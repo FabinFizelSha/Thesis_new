@@ -69,7 +69,7 @@ t090  0.318  23.4
 	\label{fig:results_gt_example}
 \end{figure}
 
-{\small The masks were scored with the panoptic quality (PQ) of Kirillov et~al.~\cite{kirillov2019panoptic}, applied without class labels. A mask $p$ and a ground-truth object $g$ match if their intersection over union (IoU) exceeds 0.5; since neither masks nor objects overlap, each object has at most one such mask, and the result is independent of the order of the masks. Unmatched objects count as false negatives ($\mathit{FN}$), unmatched masks as false positives ($\mathit{FP}$). Pooled over all frames,
+{\small The masks were scored with the panoptic quality (PQ) of Kirillov et al.~\cite{kirillov2019panoptic}, applied without class labels. A mask $p$ and a ground-truth object $g$ match if their intersection over union (IoU) exceeds 0.5; since neither masks nor objects overlap, each object has at most one such mask, and the result is independent of the order of the masks. Unmatched objects count as false negatives ($\mathit{FN}$), unmatched masks as false positives ($\mathit{FP}$). Pooled over all frames,
 \begin{equation}
 	\mathrm{PQ} =
 	\underbrace{\frac{\sum_{(p,g) \in \mathit{TP}} \mathrm{IoU}(p,g)}{|\mathit{TP}|}}_{\text{segmentation quality (SQ)}}
