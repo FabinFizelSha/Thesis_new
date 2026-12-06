@@ -406,7 +406,7 @@ P3      63    88    68    4.8   2.9   4.1
 }
 
 % ===========================================================================
-\section{VLM Model and Prompt Comparison}
+\section{VLM and Prompt Comparison}
 \label{sec:results_vlm}
 
 {\small The VLM and its prompt were evaluated online, in the running pipeline, so that the model received exactly the crops produced by the tracking and view selection of Section~\ref{sec:results_tracking}. Every run replayed the office sequence of uHumans2~\cite{rosinol2021kimera} at a rate of 0.1 on a Jetson AGX Orin and was stopped after 700\,s of wall-clock time, about 70\,s of scene time, so that all runs covered the same part of the scene and produced about 50 object crops each. Retrieval was disabled and its memory cleared before every run, so that every unlabelled object was sent to the VLM. All other settings were those of the production configuration; only the model and the prompt were changed. The benchmark concerns the identification of objects only: the prompts compared request the label, the mobility class and their confidences, but no risk-relevant information, so the visual-state description of Section~\ref{subsec:method_vlm_contract} was not part of it.\par}
