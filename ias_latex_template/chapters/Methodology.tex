@@ -14,7 +14,7 @@
 \begin{figure}[htbp]
 	\centering
 	\includegraphics[width=\textwidth]{example_images/method_framework_overview.png}
-	\caption{Overview of the proposed framework, showing the synchronous per-frame path (solid) and the asynchronous per-track path (dashed).}
+	\caption[Overview of the proposed framework]{Overview of the proposed framework, showing the synchronous per-frame path (solid) and the asynchronous per-track path (dashed).}
 	\label{fig:method_framework}
 \end{figure}
 
@@ -227,7 +227,7 @@ where $w_k^{(\mu)}$ are mode-dependent weights with the largest weight on the vo
 		\draw[arr] (adm.east) ++(2.5mm,0) |- node[edgelbl, pos=0.75, above]{no} (new.west);
 	\end{tikzpicture}
 	\small
-	\caption{Association of one observation with the existing tracks. The three-dimensional overlap selects the tier of the acceptance rule (Equation~\ref{eq:association_score}).}
+	\caption[Association of an observation with the existing tracks]{Association of one observation with the existing tracks. The three-dimensional overlap selects the tier of the acceptance rule (Equation~\ref{eq:association_score}).}
 	\label{fig:method_association}
 \end{figure}
  
