@@ -1,15 +1,15 @@
 [0] Config.pm:307> INFO - This is Biber 2.19
 [0] Config.pm:310> INFO - Logfile is 'Thesis_report_Fabin.blg'
-[51] biber:340> INFO - === Sun Dec  6, 2026, 19:10:55
-[62] Biber.pm:419> INFO - Reading 'Thesis_report_Fabin.bcf'
-[124] Biber.pm:979> INFO - Found 64 citekeys in bib section 0
-[132] Biber.pm:4419> INFO - Processing section 0
-[139] Biber.pm:4610> INFO - Looking for bibtex file 'bibliography.bib' for section 0
-[142] bibtex.pm:1713> INFO - LaTeX decoding ...
+[52] biber:340> INFO - === Tue Dec  8, 2026, 23:17:01
+[63] Biber.pm:419> INFO - Reading 'Thesis_report_Fabin.bcf'
+[125] Biber.pm:979> INFO - Found 64 citekeys in bib section 0
+[134] Biber.pm:4419> INFO - Processing section 0
+[141] Biber.pm:4610> INFO - Looking for bibtex file 'bibliography.bib' for section 0
+[143] bibtex.pm:1713> INFO - LaTeX decoding ...
 [176] bibtex.pm:1519> INFO - Found BibTeX data source 'bibliography.bib'
 [565] UCollate.pm:68> INFO - Overriding locale 'en-US' defaults 'variable = shifted' with 'variable = non-ignorable'
 [565] UCollate.pm:68> INFO - Overriding locale 'en-US' defaults 'normalization = NFD' with 'normalization = prenormalized'
 [565] Biber.pm:4239> INFO - Sorting list 'none/global//global/global' of type 'entry' with template 'none' and locale 'en-US'
 [565] Biber.pm:4245> INFO - No sort tailoring available for locale 'en-US'
-[594] bbl.pm:660> INFO - Writing 'Thesis_report_Fabin.bbl' with encoding 'UTF-8'
-[615] bbl.pm:763> INFO - Output to Thesis_report_Fabin.bbl
+[591] bbl.pm:660> INFO - Writing 'Thesis_report_Fabin.bbl' with encoding 'UTF-8'
+[611] bbl.pm:763> INFO - Output to Thesis_report_Fabin.bbl

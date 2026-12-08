@@ -1,12 +1,12 @@
 # Fdb version 4
-["biber Thesis_report_Fabin"] 1796580654.75835 "Thesis_report_Fabin.bcf" "Thesis_report_Fabin.bbl" "Thesis_report_Fabin" 1796763536.36383 0
-  "Thesis_report_Fabin.bcf" 1796763536.14961 126108 100a471507c6f33701dfb81ae7a5c817 "pdflatex"
+["biber Thesis_report_Fabin"] 1796768221.16424 "Thesis_report_Fabin.bcf" "Thesis_report_Fabin.bbl" "Thesis_report_Fabin" 1796768235.99283 0
+  "Thesis_report_Fabin.bcf" 1796768235.8018 126108 5e9c1246894e71f7a3bb9c5ea71c35fe "pdflatex"
   "bibliography.bib" 1796578279.97263 28240 fdbb69088597ba698d2a6fdb2d61a0e4 ""
   (generated)
   "Thesis_report_Fabin.bbl"
   "Thesis_report_Fabin.blg"
   (rewritten before read)
-["pdflatex"] 1796763529.17325 "Thesis_report_Fabin.tex" "Thesis_report_Fabin.pdf" "Thesis_report_Fabin" 1796763536.36414 0
+["pdflatex"] 1796768228.9946 "Thesis_report_Fabin.tex" "Thesis_report_Fabin.pdf" "Thesis_report_Fabin" 1796768235.99314 0
   "/etc/texmf/web2c/texmf.cnf" 1779465110.20949 475 c0e671620eb5563b2130f56340a5fde8 ""
   "/usr/share/texlive/texmf-dist/fonts/enc/dvips/base/8r.enc" 1165713224 4850 80dc9bab7f31fb78a000ccfed0e27cab ""
   "/usr/share/texlive/texmf-dist/fonts/map/fontname/texfonts.map" 1577235249 3524 cb3e574dea2d1052e39280babc910dc8 ""
@@ -202,7 +202,6 @@
   "/usr/share/texlive/texmf-dist/tex/latex/base/t1cmtt.fd" 1705352648 2443 790016d75def8d3127df5c216a45abcc ""
   "/usr/share/texlive/texmf-dist/tex/latex/base/textcomp.sty" 1705352648 2894 fc64867f9d198785eabe71a88276a9cb ""
   "/usr/share/texlive/texmf-dist/tex/latex/biblatex-ieee/ieee.bbx" 1638912315 20021 af496425072862e81e424c104c403595 ""
-  "/usr/share/texlive/texmf-dist/tex/latex/biblatex-ieee/ieee.cbx" 1638912315 4682 63056ede870333cd64f17ee967145cf9 ""
   "/usr/share/texlive/texmf-dist/tex/latex/biblatex/bbx/numeric-comp.bbx" 1342308459 92 7cdbb04a1e32fba0fbb91b6e6d123497 ""
   "/usr/share/texlive/texmf-dist/tex/latex/biblatex/bbx/numeric.bbx" 1609451401 1818 9ed166ac0a9204a8ebe450ca09db5dde ""
   "/usr/share/texlive/texmf-dist/tex/latex/biblatex/bbx/standard.bbx" 1609451401 25680 409c3f3d570418bc545e8065bebd0688 ""
@@ -326,14 +325,14 @@
   "/usr/share/texmf/web2c/texmf.cnf" 1707919699 40399 f2c302f7d2af602abb742093540a5834 ""
   "/var/lib/texmf/fonts/map/pdftex/updmap/pdftex.map" 1779465126.55966 5472669 54eaf61a88b6b7896ebd0dac973cb29c ""
   "/var/lib/texmf/web2c/pdftex/pdflatex.fmt" 1779465157 8213269 cd87e51f7acd51556c94309c9b3ea6ef ""
-  "Thesis_report_Fabin.aux" 1796763536.10762 112097 ca8c04de2bc5bb65345c482713c74cdf "pdflatex"
-  "Thesis_report_Fabin.bbl" 1796580655.78254 123777 180dea9a9088ea3934357edae376322f "biber Thesis_report_Fabin"
-  "Thesis_report_Fabin.lof" 1796763536.15061 4094 f1de41658c70570b8bace837945195e8 "pdflatex"
-  "Thesis_report_Fabin.lot" 1796763536.15061 1268 5bb65c44eb40dfc53dee552332e2ba2c "pdflatex"
-  "Thesis_report_Fabin.out" 1796763530.95227 0 d41d8cd98f00b204e9800998ecf8427e "pdflatex"
-  "Thesis_report_Fabin.run.xml" 1796763536.15061 2604 3316da312b9c08fb08004e1be09176bf "pdflatex"
+  "Thesis_report_Fabin.aux" 1796768235.75979 112097 22300e4e01dfb823cc16be0a97f40a7b "pdflatex"
+  "Thesis_report_Fabin.bbl" 1796768222.1866 123777 1b1b1c706043033c0db49a053a25290e "biber Thesis_report_Fabin"
+  "Thesis_report_Fabin.lof" 1796768235.8038 4094 db4bf6f83cf3c5a2e51f06deea709093 "pdflatex"
+  "Thesis_report_Fabin.lot" 1796768235.8038 1268 5bb65c44eb40dfc53dee552332e2ba2c "pdflatex"
+  "Thesis_report_Fabin.out" 1796768230.54163 0 d41d8cd98f00b204e9800998ecf8427e "pdflatex"
+  "Thesis_report_Fabin.run.xml" 1796768235.8038 2576 0a5c531032778b1868e0aca16f60fd25 "pdflatex"
   "Thesis_report_Fabin.tex" 1796576267.27736 1821 b450d367d90a91464ba5091a36f2b785 ""
-  "Thesis_report_Fabin.toc" 1796763536.15061 8478 b33eb6c3a310d6c871d6db0deb15057d "pdflatex"
+  "Thesis_report_Fabin.toc" 1796768235.8038 8478 925b91e0d689e3bc401bd899f7a3c4de "pdflatex"
   "chapters/Abstract.tex" 1796579000.42003 2949 044e8104a73b85be9db5d1d6ef4d85b8 ""
   "chapters/Appendix_VLM_Prompts.tex" 1792933356.84668 24617 978d3cc328c28162c7210f37c27c946c ""
   "chapters/Conclusion.tex" 1796579000.42008 16991 71c1373ddadc988cf6df4ddc5c943b85 ""
@@ -341,7 +340,7 @@
   "chapters/Introduction.tex" 1796763490.98408 9188 6e7371767a50f2dd9646765dd712fbd0 ""
   "chapters/Methodology.tex" 1796763490.98411 66992 fb31838e89e8827bfc0904186a0edd06 ""
   "chapters/Results.tex" 1796763490.98416 56010 47bcdb325e227d0e17484a20b6ed778f ""
-  "chapters/Theory.tex" 1796763490.98422 86149 e30b3ab9c98277503f98b9a5503b813b ""
+  "chapters/Theory.tex" 1796763882.45076 86171 783b78385144666330a98c3f6a19ba47 ""
   "example_images/Dynamic_graph.png" 1793650769.2715 182015 efeb1efa8992905fd2c192835a9262b2 ""
   "example_images/HRC_safety_productivity.png" 1790623979.55114 863145 5a362705cef0f90cff1c94b37a783179 ""
   "example_images/Open_loris1.png" 1793647336.1553 368384 a2190aca177c3a0dfe46c9b31a8f3b2d ""
@@ -373,7 +372,7 @@
   "example_images/safetydetect_pipeline.png" 1790623979.56425 215288 ce3e6b6e26da06bdadbab36c0df23cff ""
   "example_images/scene-graph-example.png" 1790623979.56553 1413762 7b91727db7d47e45a56c82c5b0703c6a ""
   "example_images/scenegraphfusion_pipeline.png" 1790623979.56587 175751 697e535bffb696fc906d25469b2fbc0b ""
-  "iasthesis.sty" 1796576599.68726 17611 70bfdafc6c53b77a18dc2e668faed48d ""
+  "iasthesis.sty" 1796768202.40337 17644 6b3099f43b1ac2ce28f913ef50b9f971 ""
   "settings.tex" 1793483032.74841 5489 4b04e2f89bf2e72c804aa8d98229c135 ""
   "template-images/logo-ias.pdf" 1790623979.57751 4571 65b546ce7fbab551d47d6dc86c5cb64d ""
   "template-images/logo-unistuttgart-englisch+ias_80x25.pdf" 1790623979.57784 18892 4a23027451dba2acb88ad3dc6a4b397d ""

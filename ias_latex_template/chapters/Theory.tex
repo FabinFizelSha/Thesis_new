@@ -24,7 +24,7 @@ However, industrial HRC must address three closely related aspects: ensuring hum
 
 \begin{figure}[htbp]
     \centering
-    \includegraphics[width=0.7\textwidth]{example_images/HRC_safety_productivity.png}
+    \includegraphics[width=\textwidth, trim=40 190 0 140, clip]{example_images/HRC_safety_productivity.png}
     \caption[Main challenges in HRC]{Main challenges in HRC~\cite{kumar2021hrc}.}
     \label{fig:hrc_challenges}
 \end{figure}
@@ -59,7 +59,7 @@ Both conventional risk assessment and existing safeguarding measures thus rely o
 
 The integration of AI into robotic perception, planning, and control further amplifies these limitations. While AI-based components improve flexibility and autonomy, they also make robot behaviour harder to predict completely during design-time safety analysis. Safety assurance of AI-based systems is further complicated by dataset dependence, black-box behaviour, limited explainability, and lifecycle assurance challenges~\cite{silvaneto2022aisafetyassurance}.
 
-Conventional risk assessment should therefore be understood as a necessary baseline rather than a complete solution for adaptive autonomous robotic systems. What is additionally required is dynamic and context-aware risk assessment that incorporates runtime information such as robot state, human presence, object locations, spatial relationships, perception uncertainty, and environmental changes. Automated and continuous risk assessment has been proposed for software-defined robotic systems~\cite{grimmeisen2023continuousrisk}. At the same time, AI can itself support dynamic risk assessment when its outputs are structured, bounded, and interpretable. In this thesis, this motivates the use of a spatial risk-annotated scene graph, which represents objects, spatial relations, uncertainty, and risk-related context in a machine-readable form to support dynamic risk assessment in autonomous robotic systems.
+Conventional risk assessment should therefore be understood as a necessary baseline rather than a complete solution for autonomous robotic systems. What is additionally required is dynamic and context-aware risk assessment that incorporates runtime information such as robot state, human presence, object locations, spatial relationships, perception uncertainty, and environmental changes. Automated and continuous risk assessment has been proposed for software-defined robotic systems~\cite{grimmeisen2023continuousrisk}. At the same time, AI can itself support dynamic risk assessment when its outputs are structured, bounded, and interpretable. In this thesis, this motivates the use of a spatial risk-annotated scene graph, which represents objects, spatial relations, uncertainty, and risk-related context in a machine-readable form to support dynamic risk assessment in autonomous robotic systems.
 
 }
 
