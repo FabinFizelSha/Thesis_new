@@ -18,7 +18,7 @@
 	\label{fig:method_framework}
 \end{figure}
 
-{\small The framework operates on two time scales. A per-frame path processes every observation at the rate of the camera and is responsible for geometry, tracking, and mapping, whereas an asynchronous path processes individual objects and is responsible for labels, confidence values, and mobility. The two paths are connected only through numeric slot identifiers (IDs) that identify persistent objects.\par}
+{\small The framework operates on two time scales. A per-frame path processes every observation at the rate of the camera and is responsible for geometry, tracking, and mapping, whereas an asynchronous path processes individual objects and is responsible for labels, confidence values, and mobility. The two paths are connected only through numeric slot Identifiers (IDs) that identify persistent objects.\par}
 
 {\small Data enters at the preprocessor, which associates the RGB, depth, calibration, and odometry streams in time, rejects frames without a consistent association or with mismatched image resolutions, converts depth into metric units, and outputs a single RGB-D-pose frame in the common map frame (Section~\ref{sec:method_preprocessing}). Synchronisation is thus resolved once for all downstream components.\par}
 
