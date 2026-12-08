@@ -153,7 +153,7 @@ where $\mathit{TP}$ is the set of matched pairs. SQ measures how closely the fou
 	\label{fig:results_sam_backend}
 \end{figure}
 
-{\small A second experiment aimed to find a NanoSAM configuration that is fast enough for the pipeline while keeping as much of the segmentation quality as possible, and to check whether the overlap between the generated masks can be reduced without losing accuracy. It used the same frames, scoring and timing as the first experiment, but took the input scale of 0.85, the cap of 8 masks and the minimum mask size of 3500 pixels from the pipeline configuration; the two experiments are therefore not directly comparable. Three parameters were varied one at a time, each step keeping the values chosen before. The grid density was varied from $7 \times 7$ to $3 \times 3$ and chosen as a trade-off between PQ and latency. The mask threshold (0.70, 0.80, 0.90) was then tested for its effect on PQ. Finally, the NMS IoU (0, 0.10, 0.15, 0.30) was varied to determine how strongly overlapping masks can be suppressed without reducing PQ, since overlapping masks lead to overlapping object crops.\par}
+{\small A second experiment aimed to find a NanoSAM configuration that is fast enough for the pipeline while keeping as much of the segmentation quality as possible, and to check whether the overlap between the generated masks can be reduced without losing accuracy. It used the same frames, scoring and timing as the first experiment, but took the input scale of 0.85, the cap of 8 masks and the minimum mask size of 3500 pixels from the pipeline configuration; the two experiments are therefore not directly comparable. Three parameters were varied one at a time, each step keeping the values chosen before. The grid density was varied from $7 \times 7$ to $3 \times 3$ and chosen as a trade-off between PQ and latency. The mask threshold (0.70, 0.80, 0.90) was then tested for its effect on PQ\@. Finally, the NMS IoU (0, 0.10, 0.15, 0.30) was varied to determine how strongly overlapping masks can be suppressed without reducing PQ, since overlapping masks lead to overlapping object crops.\par}
 
 {\small Sparser grids lose PQ almost entirely through recall (Figure~\ref{fig:results_sam_grid}), while SQ and precision stay nearly constant: fewer prompts miss objects rather than producing poorer masks. Since the encoder takes a constant 11\,ms, the latency is governed by the number of prompts. The loss of PQ steepens below $5 \times 5$, and a $4 \times 4$ grid was chosen as the balance, with a 95th-percentile latency of only 44\,ms. The mask threshold has almost no effect on PQ, so a conservative value of 0.80 was chosen. For the NMS, only the complete suppression of overlaps costs accuracy, because it removes about one valid mask per frame; any IoU from 0.10 upwards gives the same PQ, and 0.30 was chosen, since it keeps slightly more masks per frame while the overlap remains a few per cent of the pixels.\par}
 
@@ -409,7 +409,7 @@ P3      63    88    68    4.8   2.9   4.1
 \section{VLM and Prompt Comparison}
 \label{sec:results_vlm}
 
-{\small The VLM and its prompt were evaluated online, in the running pipeline, so that the model received exactly the crops produced by the tracking and view selection of Section~\ref{sec:results_tracking}. Every run replayed the office sequence of uHumans2~\cite{rosinol2021kimera} at a rate of 0.1 on a Jetson AGX Orin and was stopped after 700\,s of wall-clock time, about 70\,s of scene time, so that all runs covered the same part of the scene and produced about 50 object crops each. Retrieval was disabled and its memory cleared before every run, so that every unlabelled object was sent to the VLM. All other settings were those of the production configuration; only the model and the prompt were changed. The benchmark concerns the identification of objects only: the prompts compared request the label, the mobility class and their confidences, but no risk-relevant information, so the visual-state description of Section~\ref{subsec:method_vlm_contract} was not part of it.\par}
+{\small The VLM and its prompt were evaluated online, in the running pipeline, so that the model received exactly the crops produced by the tracking and view selection of Section~\ref{sec:results_tracking}. Every run replayed the office sequence of uHumans2~\cite{rosinol2021kimera} at a rate of 0.1 on a Jetson AGX Orin and was stopped after 700\,s of wall-clock time, about 70\,s of scene time, so that all runs covered the same part of the scene and produced about 50 object crops each. Retrieval was disabled and its memory cleared before every run, so that every unlabelled object was sent to the VLM\@. All other settings were those of the production configuration; only the model and the prompt were changed. The benchmark concerns the identification of objects only: the prompts compared request the label, the mobility class and their confidences, but no risk-relevant information, so the visual-state description of Section~\ref{subsec:method_vlm_contract} was not part of it.\par}
 
 {\small For every labelling call, the pipeline saved the crop as sent to the model, together with the returned label, mobility class and confidences, the validation result and the inference time reported by llama.cpp~\cite{llamacpp}. After each run, the crops were inspected manually, the correct label was recorded and every wrong answer was assigned to an error type. Accuracy is strict: an answer counts as correct only if both label and mobility class are right, although, since all objects in this scene are static, mobility never cost a point.\par}
 
@@ -652,7 +652,7 @@ P3      63    88    68    4.8   2.9   4.1
         \legend{AGX Orin, AGX Thor}
       \end{axis}
     \end{tikzpicture}
-    \caption{\small Throughput, final configuration}
+    \caption{\small Throughput, final configuration.}
   \end{subfigure}\hfill
   \begin{subfigure}[b]{0.6\textwidth}
     \centering
@@ -676,7 +676,7 @@ P3      63    88    68    4.8   2.9   4.1
         \legend{AGX Orin (indicative), AGX Thor}
       \end{axis}
     \end{tikzpicture}
-    \caption{\small Per-frame latency, frame arrival to Hydra input}
+    \caption{\small Per-frame latency, frame arrival to Hydra input.}
   \end{subfigure}
   \caption[Throughput and Phase~1 latency at saturated input]{\small Runtime at saturated input: (a) throughput (Thor: mean $\pm$ std of three runs), (b) Phase~1 latency (Orin indicative).}
   \label{fig:results_runtime_throughput}
@@ -737,7 +737,7 @@ P3      63    88    68    4.8   2.9   4.1
         \legend{AGX Orin, AGX Thor}
       \end{axis}
     \end{tikzpicture}
-    \caption{\small Per-call latency}
+    \caption{\small Per-call latency.}
   \end{subfigure}\hfill
   \begin{subfigure}[b]{0.48\textwidth}
     \centering
@@ -758,13 +758,13 @@ P3      63    88    68    4.8   2.9   4.1
         \legend{Prompt processing ($\approx$325 tokens), Generation ($\approx$50 tokens)}
       \end{axis}
     \end{tikzpicture}
-    \caption{\small Split of a Thor call}
+    \caption{\small Split of a Thor call.}
   \end{subfigure}
   \caption[Runtime of the object-labelling VLM]{\small Object-labelling VLM (Qwen3.5-4B, Q4\_K\_M, prompt P3). (a) Time per call on Orin at a low input rate (rate 0.1) and on Thor within the running pipeline. (b) Split of a Thor call into prompt processing and token generation, taken from the server log.}
   \label{fig:results_runtime_vlm}
 \end{figure}
 
-{\small The pipeline is GPU-bound on Thor. During processing, the GPU was busy about 90\,\% of the time on average, whereas the CPU load stayed at about 40\,\%. Memory use remained at about 24\,GiB, a fraction of the 122\,GiB available. The board drew about 81\,W on average and at most 109\,W, which corresponds to about 17\,J per processed frame, and the GPU temperature did not exceed 63\,$^{\circ}$C. Downstream of Phase~1, the update rates were measured on the published topics, so they are output rates rather than internal computation times. Hydra~\cite{hughes2022hydra} (Section~\ref{subsec:impl_hydra}) published a new scene graph at about 1.4\,Hz, and a processed frame typically appeared in the next graph within about 0.4\,s (median). The Fuser updated its output at only about 0.3\,Hz instead of the configured 1\,Hz. The risk layer thus receives a refreshed scene graph at about 1.4\,Hz, but a fused, risk-annotated view only about every 3 to 4\,s. Overall, the Jetson AGX Thor processes about 4.8\,fps, roughly twice the rate of the Orin, and geometry and object tracking keep pace with this rate, so that each processed frame reaches Hydra within about 0.3\,s on average. Semantic labelling, in contrast, lags considerably on a first visit and catches up only once objects are revisited, which defines the principal runtime limitation discussed in Chapter~\ref{chap:limitations}.\par}
+{\small The pipeline is GPU-bound on Thor. During processing, the GPU was busy about 90\,\% of the time on average, whereas the CPU load stayed at about 40\,\%. Memory use remained at about 24\,GiB, a fraction of the 122\,GiB available. The board drew about 81\,W on average and at most 109\,W, which corresponds to about 17\,J per processed frame, and the GPU temperature did not exceed 63\,$^{\circ}$C\@. Downstream of Phase~1, the update rates were measured on the published topics, so they are output rates rather than internal computation times. Hydra~\cite{hughes2022hydra} (Section~\ref{subsec:impl_hydra}) published a new scene graph at about 1.4\,Hz, and a processed frame typically appeared in the next graph within about 0.4\,s (median). The Fuser updated its output at only about 0.3\,Hz instead of the configured 1\,Hz. The risk layer thus receives a refreshed scene graph at about 1.4\,Hz, but a fused, risk-annotated view only about every 3 to 4\,s. Overall, the Jetson AGX Thor processes about 4.8\,fps, roughly twice the rate of the Orin, and geometry and object tracking keep pace with this rate, so that each processed frame reaches Hydra within about 0.3\,s on average. Semantic labelling, in contrast, lags considerably on a first visit and catches up only once objects are revisited, which defines the principal runtime limitation discussed in Chapter~\ref{chap:limitations}.\par}
 
 
 

@@ -647,6 +647,11 @@ INPUT /usr/share/texlive/texmf-dist/fonts/tfm/public/mathpazo/zplmb7y.tfm
 INPUT /usr/share/texlive/texmf-dist/fonts/tfm/public/mathpazo/zplmb7y.tfm
 INPUT /usr/share/texlive/texmf-dist/fonts/tfm/public/mathpazo/zplmb7t.tfm
 INPUT /usr/share/texlive/texmf-dist/fonts/tfm/public/mathpazo/zplmb7t.tfm
+INPUT ./example_images/conceptgraphs_pipeline.png
+INPUT ./example_images/conceptgraphs_pipeline.png
+INPUT ./example_images/conceptgraphs_pipeline.png
+INPUT ./example_images/conceptgraphs_pipeline.png
+INPUT ./example_images/conceptgraphs_pipeline.png
 INPUT /usr/share/texlive/texmf-dist/fonts/vf/public/mathpazo/zplmr7t.vf
 INPUT /usr/share/texlive/texmf-dist/fonts/tfm/public/mathpazo/fplmr.tfm
 INPUT /usr/share/texlive/texmf-dist/fonts/tfm/adobe/palatino/pplr8r.tfm
@@ -666,11 +671,6 @@ INPUT /usr/share/texlive/texmf-dist/fonts/tfm/public/cm/cmsy10.tfm
 INPUT /usr/share/texlive/texmf-dist/fonts/tfm/public/mathpazo/fplmr.tfm
 INPUT /usr/share/texlive/texmf-dist/fonts/vf/adobe/palatino/pplr9t.vf
 INPUT /usr/share/texlive/texmf-dist/fonts/vf/adobe/palatino/pplr9t.vf
-INPUT ./example_images/conceptgraphs_pipeline.png
-INPUT ./example_images/conceptgraphs_pipeline.png
-INPUT ./example_images/conceptgraphs_pipeline.png
-INPUT ./example_images/conceptgraphs_pipeline.png
-INPUT ./example_images/conceptgraphs_pipeline.png
 INPUT ./example_images/opengraph_pipeline.png
 INPUT ./example_images/opengraph_pipeline.png
 INPUT ./example_images/opengraph_pipeline.png

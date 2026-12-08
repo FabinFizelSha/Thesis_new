@@ -1173,8 +1173,8 @@
       \strng{authorbibnamehash}{4a996f7772591f58353ee2858a5ceb38}
       \strng{authornamehash}{e68f18542e8e3cf23d060a87d3ee46ad}
       \strng{authorfullhash}{4a996f7772591f58353ee2858a5ceb38}
-      \field{sortinit}{6}
-      \field{sortinithash}{b33bc299efb3c36abec520a4c896a66d}
+      \field{sortinit}{5}
+      \field{sortinithash}{20e9b4b0b173788c5dace24730f47d8c}
       \field{labelnamesource}{author}
       \field{labeltitlesource}{title}
       \field{journaltitle}{IEEE Robotics and Automation Letters}
@@ -2863,8 +2863,8 @@
       \strng{authorbibnamehash}{b7f0fb90e404efb48f8a85a517dec3c9}
       \strng{authornamehash}{b7f0fb90e404efb48f8a85a517dec3c9}
       \strng{authorfullhash}{b7f0fb90e404efb48f8a85a517dec3c9}
-      \field{sortinit}{1}
-      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{sortinit}{2}
+      \field{sortinithash}{8b555b3791beccb63322c22f3320aa9a}
       \field{labelnamesource}{author}
       \field{labeltitlesource}{title}
       \field{title}{Intel RealSense Depth Camera D455}
@@ -2892,8 +2892,8 @@
       \strng{authorbibnamehash}{1816738b3d76b98cee588de847aee6f0}
       \strng{authornamehash}{1816738b3d76b98cee588de847aee6f0}
       \strng{authorfullhash}{1816738b3d76b98cee588de847aee6f0}
-      \field{sortinit}{1}
-      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{sortinit}{2}
+      \field{sortinithash}{8b555b3791beccb63322c22f3320aa9a}
       \field{labelnamesource}{author}
       \field{labeltitlesource}{title}
       \field{title}{Unitree Go1}
