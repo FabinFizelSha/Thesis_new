@@ -2863,8 +2863,8 @@
       \strng{authorbibnamehash}{b7f0fb90e404efb48f8a85a517dec3c9}
       \strng{authornamehash}{b7f0fb90e404efb48f8a85a517dec3c9}
       \strng{authorfullhash}{b7f0fb90e404efb48f8a85a517dec3c9}
-      \field{sortinit}{2}
-      \field{sortinithash}{8b555b3791beccb63322c22f3320aa9a}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
       \field{labelnamesource}{author}
       \field{labeltitlesource}{title}
       \field{title}{Intel RealSense Depth Camera D455}

@@ -18,15 +18,15 @@
 \contentsline {subsection}{\numberline {2.3.2}SceneGraphFusion}{8}{subsection.2.3.2}%
 \contentsline {subsection}{\numberline {2.3.3}ConceptGraphs}{9}{subsection.2.3.3}%
 \contentsline {subsection}{\numberline {2.3.4}OpenGraph}{10}{subsection.2.3.4}%
-\contentsline {subsection}{\numberline {2.3.5}Comparison of the Existing Approaches}{10}{subsection.2.3.5}%
+\contentsline {subsection}{\numberline {2.3.5}Comparison of the Existing Approaches}{11}{subsection.2.3.5}%
 \contentsline {section}{\numberline {2.4}Hydra-Based Spatial Scene Graph Generation}{12}{section.2.4}%
 \contentsline {subsection}{\numberline {2.4.1}Input Data and Processing Overview}{13}{subsection.2.4.1}%
 \contentsline {subsection}{\numberline {2.4.2}Layered 3D Scene Graph Representation}{13}{subsection.2.4.2}%
 \contentsline {subsection}{\numberline {2.4.3}Incremental Construction of Spatial Layers}{14}{subsection.2.4.3}%
 \contentsline {subsection}{\numberline {2.4.4}Loop Closure, Optimization, and Real-Time Architecture}{15}{subsection.2.4.4}%
-\contentsline {section}{\numberline {2.5}Risk-Annotated Scene Graph Framework Baseline}{16}{section.2.5}%
+\contentsline {section}{\numberline {2.5}Risk-Annotated Scene Graph Framework Baseline}{15}{section.2.5}%
 \contentsline {subsection}{\numberline {2.5.1}Information Flow in the Baseline Framework}{16}{subsection.2.5.1}%
-\contentsline {subsection}{\numberline {2.5.2}Scene Graph Construction and Risk Annotation}{16}{subsection.2.5.2}%
+\contentsline {subsection}{\numberline {2.5.2}Scene Graph Construction and Risk Annotation}{17}{subsection.2.5.2}%
 \contentsline {subsection}{\numberline {2.5.3}Limitations of the Baseline Framework}{17}{subsection.2.5.3}%
 \contentsline {section}{\numberline {2.6}Lightweight Promptable Segmentation with NanoSAM}{18}{section.2.6}%
 \contentsline {subsection}{\numberline {2.6.1}Architecture of SAM}{18}{subsection.2.6.1}%
@@ -38,7 +38,7 @@
 \contentsline {subsection}{\numberline {2.7.2}Object-Level SLAM with Fusion++}{22}{subsection.2.7.2}%
 \contentsline {subsection}{\numberline {2.7.3}Limitations of Fusion++}{23}{subsection.2.7.3}%
 \contentsline {subsection}{\numberline {2.7.4}Relevance for Persistent Scene Representations}{23}{subsection.2.7.4}%
-\contentsline {section}{\numberline {2.8}Visual Retrieval and VLMs}{24}{section.2.8}%
+\contentsline {section}{\numberline {2.8}Visual Retrieval and VLMs}{23}{section.2.8}%
 \contentsline {subsection}{\numberline {2.8.1}RAP}{24}{subsection.2.8.1}%
 \contentsline {subsection}{\numberline {2.8.2}VLMs}{25}{subsection.2.8.2}%
 \contentsline {subsection}{\numberline {2.8.3}The Qwen VLM Family}{26}{subsection.2.8.3}%
@@ -62,7 +62,7 @@
 \contentsline {subsection}{\numberline {3.5.3}Treatment of Static and Dynamic Objects}{43}{subsection.3.5.3}%
 \contentsline {section}{\numberline {3.6}Loop Closure and Multi-Session Consistency}{44}{section.3.6}%
 \contentsline {subsection}{\numberline {3.6.1}Consistency under Loop Closure}{44}{subsection.3.6.1}%
-\contentsline {subsection}{\numberline {3.6.2}Persistence across Sessions}{45}{subsection.3.6.2}%
+\contentsline {subsection}{\numberline {3.6.2}Persistence across Sessions}{46}{subsection.3.6.2}%
 \contentsline {chapter}{\numberline {4}Implementation}{47}{chapter.4}%
 \contentsline {section}{\numberline {4.1}Data Collection and Substitute Datasets}{47}{section.4.1}%
 \contentsline {subsection}{\numberline {4.1.1}Planned Data-Collection Campaign}{47}{subsection.4.1.1}%

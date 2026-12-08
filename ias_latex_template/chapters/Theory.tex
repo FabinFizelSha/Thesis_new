@@ -151,17 +151,7 @@ SceneGraphFusion by Wu et al.~\cite{wu2021scenegraphfusion} focuses on increment
     \label{fig:scenegraphfusion_pipeline}
 \end{figure}
 
-An important part of the method is its temporal scene graph fusion strategy. Because the semantic labels of segments and relationships are predicted multiple times over a sequence, different observations may produce different or contradictory predictions. To handle this, SceneGraphFusion stores a probability distribution and a weight for each predicted class or relationship predicate, and updates the stored probability with a weighted running average whenever a new prediction is available~\cite{wu2021scenegraphfusion}. Using $\hat{\mu}_t$ for the new prediction probability and $\hat{w}_t$ for its weight, the updated probability can be written as
-\[
-\mu_t =
-\frac{\hat{\mu}_t \hat{w}_t + \mu_{t-1} w_{t-1}}
-{\hat{w}_t + w_{t-1}},
-\]
-and the corresponding weight is updated as
-\[
-w_t = \min(w_{\max}, \hat{w}_t + w_{t-1}),
-\]
-where $w_{\max}$ is the maximum allowed weight~\cite{wu2021scenegraphfusion}. This mechanism allows repeated observations to strengthen stable predictions while reducing the influence of isolated inconsistent predictions. Because a probability distribution is kept instead of a single deterministic label, the representation also retains information about how certain each prediction is.
+An important part of the method is its temporal scene graph fusion strategy. Because the semantic labels of segments and relationships are predicted multiple times over a sequence, different observations may produce different or contradictory predictions. To handle this, SceneGraphFusion stores a probability distribution and an accumulated weight for each predicted class or relationship predicate. Whenever a new prediction is available, the stored probability is updated as a weighted running average of the previous value and the new prediction, and the weight is increased up to a fixed maximum, so that the influence of a single new observation does not vanish over long sequences~\cite{wu2021scenegraphfusion}. This mechanism allows repeated observations to strengthen stable predictions while reducing the influence of isolated inconsistent predictions. Because a probability distribution is kept instead of a single deterministic label, the representation also retains information about how certain each prediction is.
 
 }
 
@@ -581,6 +571,7 @@ Visual retrieval requires an image encoder that converts an image into a fixed-l
 
 The meaning of these embeddings results from the encoder weights, which were determined once during pre-training and remain fixed afterwards. CLIP was trained on approximately 400 million images with their captions; during training only, a separate text encoder maps each caption into the same space, and both networks are optimised so that each image lies close to its own caption and far from all others~\cite{radford2021clip}. To achieve this, the image encoder must extract features that describe objects, materials, and scenes. Images with similar content must lie close to similar captions and are therefore also close to each other. After training, images are compared using the image encoder alone. To compare a new image with a stored reference image, their embeddings are compared. Let $\mathbf{q}$ denote the embedding of the new image (the query) and $\mathbf{e}$ the embedding of a stored reference. Their squared Euclidean distance $\lVert \mathbf{q} - \mathbf{e} \rVert^2$, i.e.\ the sum of the squared differences of all 512 values, is directly related to their cosine similarity $\mathbf{q}^{\top}\mathbf{e}$. Since both embeddings have unit length,
 \begin{equation}
+\label{eq:clip_distance}
 \lVert \mathbf{q} - \mathbf{e} \rVert^2 = \lVert \mathbf{q} \rVert^2 + \lVert \mathbf{e} \rVert^2 - 2\,\mathbf{q}^{\top}\mathbf{e} = 2\left(1 - \mathbf{q}^{\top}\mathbf{e}\right).
 \end{equation}
 The distance is therefore zero for identical embeddings and increases as the cosine similarity decreases, so both measures rank stored references in the same order.
