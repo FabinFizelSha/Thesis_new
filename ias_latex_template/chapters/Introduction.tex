@@ -18,14 +18,25 @@
 
 {\small The existing risk-annotated scene graph framework~\cite{previous_rsg_thesis} brings these two directions together by adding risk-related information to a scene graph generated from red-green-blue and depth (RGB-D) data. It is, however, limited to local, frame-based scene understanding and is exposed through a service interface that is not designed for robotic middleware. It also has no mechanism for keeping objects consistent across a larger environment, and it provides only basic handling of perception uncertainty. There is therefore a need for a risk-annotated scene graph that combines the spatial consistency of systems like Hydra with flexible object identification and risk-relevant object information, and that is designed for integration into a mobile robotic system during operation.\par}
 
+
+
 \section{Goal of the Thesis}
 \label{sec:goal_of_thesis}
 
-{\small The goal of this thesis is to extend the existing risk-annotated scene graph framework~\cite{previous_rsg_thesis} into a 3D spatial scene graph that provides up-to-date environmental context for dynamic risk assessment. The scene graph should describe the objects in the environment, their spatial context, and their risk-relevant properties. The work focuses on four aspects: portability, spatial scalability, uncertainty awareness, and near-real-time operation.\par}
+{\small The goal of this thesis is to extend the existing risk-annotated scene graph framework~\cite{previous_rsg_thesis} into a 3D spatial scene graph that provides up-to-date environmental context for dynamic risk assessment. The scene graph should describe the objects in the environment, their spatial context, and their risk-relevant properties. The work focuses on four aspects:\par}
 
-{\small The first goal is to integrate the baseline framework into the Robot Operating System~2 (ROS~2)~\cite{macenski2022ros2}, so that it can interact directly with robotic sensors, localisation, and mapping components. The second goal is to ground the scene graph in a spatial map, so that objects observed at different times and locations share a common reference frame and remain spatially consistent when areas are revisited. Object identification should support open-vocabulary semantic perception, removing the dependence on ground-truth semantic labels or a fixed set of object classes.\par}
+\begin{enumerate}
+    \item {\small \textbf{Portability.} The baseline framework is integrated into the Robot Operating System~2 (ROS~2)~\cite{macenski2022ros2}, so that it can interact directly with robotic sensors, localisation, and mapping components.\par}
 
-{\small The third goal is to represent uncertainty associated with object identification, mobility, and continued presence in the environment. The fourth goal is to support near-real-time operation on embedded robotic hardware. Finally, the framework is evaluated on the simulated uHumans2 dataset~\cite{rosinol2021kimera} and the real-world OpenLORIS-Scene dataset~\cite{shi2020openloris}, focusing on object tracking and labelling, scene graph consistency, and runtime behaviour.\par}
+    \item {\small \textbf{Spatial scalability.} The scene graph is grounded in a spatial map, so that objects observed at different times and locations share a common reference frame and remain spatially consistent when areas are revisited. Object identification is based on open-vocabulary semantic perception, which removes the dependence on ground-truth semantic labels or a fixed set of object classes.\par}
+
+    \item {\small \textbf{Uncertainty awareness.} The uncertainty associated with object identification, mobility, and continued presence in the environment is represented in the scene graph.\par}
+
+    \item {\small \textbf{Near-real-time operation.} The framework supports near-real-time operation on embedded robotic hardware.\par}
+\end{enumerate}
+
+{\small The framework is evaluated on the simulated uHumans2 dataset~\cite{rosinol2021kimera} and the real-world OpenLORIS-Scene dataset~\cite{shi2020openloris}, focusing on object tracking and labelling, scene graph consistency, and runtime behaviour.\par}
+
 
 \section{Contributions}
 

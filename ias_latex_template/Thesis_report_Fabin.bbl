@@ -58,8 +58,8 @@
       \strng{authornamehash}{ec665a4d6ae588c7e58ebff533460a47}
       \strng{authorfullhash}{ec665a4d6ae588c7e58ebff533460a47}
       \field{extraname}{1}
-      \field{sortinit}{1}
-      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{sortinit}{3}
+      \field{sortinithash}{ad6fe7482ffbd7b9f99c9e8b5dccd3d7}
       \field{labelnamesource}{author}
       \field{labeltitlesource}{title}
       \field{day}{7}
@@ -95,8 +95,8 @@
       \strng{authornamehash}{ec665a4d6ae588c7e58ebff533460a47}
       \strng{authorfullhash}{ec665a4d6ae588c7e58ebff533460a47}
       \field{extraname}{2}
-      \field{sortinit}{1}
-      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{sortinit}{5}
+      \field{sortinithash}{20e9b4b0b173788c5dace24730f47d8c}
       \field{labelnamesource}{author}
       \field{labeltitlesource}{title}
       \field{title}{World Robotics 2025: Press Conference Presentation}
@@ -137,8 +137,8 @@
       \strng{authorbibnamehash}{1364942c4861338c7de17b77da3fb492}
       \strng{authornamehash}{da6cdf3701c034ae3d85efded0d096ee}
       \strng{authorfullhash}{1364942c4861338c7de17b77da3fb492}
-      \field{sortinit}{1}
-      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{sortinit}{7}
+      \field{sortinithash}{108d0be1b1bee9773a1173443802c0a3}
       \field{labelnamesource}{author}
       \field{labeltitlesource}{title}
       \field{journaltitle}{IEEE Access}
@@ -167,8 +167,8 @@
       \strng{authornamehash}{7058e4bd76f877c52b621c942b30613c}
       \strng{authorfullhash}{7058e4bd76f877c52b621c942b30613c}
       \field{extraname}{1}
-      \field{sortinit}{1}
-      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{sortinit}{8}
+      \field{sortinithash}{a231b008ebf0ecbe0b4d96dcc159445f}
       \field{labelnamesource}{author}
       \field{labeltitlesource}{title}
       \field{title}{ISO 12100: Safety of machinery -- General principles for design -- Risk assessment and risk reduction}
@@ -206,8 +206,8 @@
       \strng{authorbibnamehash}{fae7227756601197a3651bf9c4110f2b}
       \strng{authornamehash}{d0e9ee550c2cce80be9cefc240640d88}
       \strng{authorfullhash}{fae7227756601197a3651bf9c4110f2b}
-      \field{sortinit}{1}
-      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{sortinit}{9}
+      \field{sortinithash}{0a5ebc79d83c96b6579069544c73c7d4}
       \field{labelnamesource}{author}
       \field{labeltitlesource}{title}
       \field{booktitle}{2023 IEEE 19th International Conference on Automation Science and Engineering (CASE)}
@@ -218,6 +218,105 @@
       \verb{doi}
       \verb 10.1109/CASE56687.2023.10260416
       \endverb
+    \endentry
+    \entry{armeni2019threedscenegraph}{inproceedings}{}
+      \name{author}{7}{}{%
+        {{hash=60c30c11033d50a7830227e21d7de619}{%
+           family={Armeni},
+           familyi={A\bibinitperiod},
+           given={Iro},
+           giveni={I\bibinitperiod}}}%
+        {{hash=9e3c3454501b151b39c1719675d1a775}{%
+           family={He},
+           familyi={H\bibinitperiod},
+           given={Zhi-Yang},
+           giveni={Z\bibinithyphendelim Y\bibinitperiod}}}%
+        {{hash=d9806662b24ca486664faa2ddb093991}{%
+           family={Gwak},
+           familyi={G\bibinitperiod},
+           given={JunYoung},
+           giveni={J\bibinitperiod}}}%
+        {{hash=5c4d5bffbf12972d7fa07562ce912187}{%
+           family={Zamir},
+           familyi={Z\bibinitperiod},
+           given={Amir\bibnamedelima R.},
+           giveni={A\bibinitperiod\bibinitdelim R\bibinitperiod}}}%
+        {{hash=bedef3752e42cc8501a95a23af0db2f8}{%
+           family={Fischer},
+           familyi={F\bibinitperiod},
+           given={Martin},
+           giveni={M\bibinitperiod}}}%
+        {{hash=c75a5377b6dc5213831576e88ffe553c}{%
+           family={Malik},
+           familyi={M\bibinitperiod},
+           given={Jitendra},
+           giveni={J\bibinitperiod}}}%
+        {{hash=e29c20003a517abaaac28852301c03c2}{%
+           family={Savarese},
+           familyi={S\bibinitperiod},
+           given={Silvio},
+           giveni={S\bibinitperiod}}}%
+      }
+      \strng{namehash}{de3c515bc48296129d43d2159e554292}
+      \strng{fullhash}{e576700b771a7af1542547e6875e8de5}
+      \strng{bibnamehash}{e576700b771a7af1542547e6875e8de5}
+      \strng{authorbibnamehash}{e576700b771a7af1542547e6875e8de5}
+      \strng{authornamehash}{de3c515bc48296129d43d2159e554292}
+      \strng{authorfullhash}{e576700b771a7af1542547e6875e8de5}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{booktitle}{Proceedings of the IEEE/CVF International Conference on Computer Vision}
+      \field{title}{3D Scene Graph: A Structure for Unified Semantics, 3D Space, and Camera}
+      \field{year}{2019}
+      \field{pages}{5664\bibrangedash 5673}
+      \range{pages}{10}
+    \endentry
+    \entry{wu2021scenegraphfusion}{inproceedings}{}
+      \name{author}{5}{}{%
+        {{hash=34a56aa54c3702d3d9348e07e833f9da}{%
+           family={Wu},
+           familyi={W\bibinitperiod},
+           given={Shun-Cheng},
+           giveni={S\bibinithyphendelim C\bibinitperiod}}}%
+        {{hash=136914b01c417ab8f177ac1a322bdfa6}{%
+           family={Wald},
+           familyi={W\bibinitperiod},
+           given={Johanna},
+           giveni={J\bibinitperiod}}}%
+        {{hash=b7be7bb00eaa87f428d0b9d1fe8c2553}{%
+           family={Tateno},
+           familyi={T\bibinitperiod},
+           given={Keisuke},
+           giveni={K\bibinitperiod}}}%
+        {{hash=c107bbd317cd780c2aa7006dbe61d83f}{%
+           family={Navab},
+           familyi={N\bibinitperiod},
+           given={Nassir},
+           giveni={N\bibinitperiod}}}%
+        {{hash=e71e31ec8fee14d9e0a2df6e9a85f2c4}{%
+           family={Tombari},
+           familyi={T\bibinitperiod},
+           given={Federico},
+           giveni={F\bibinitperiod}}}%
+      }
+      \strng{namehash}{41744135bb08888cbe877046d44e5982}
+      \strng{fullhash}{31291ab042e33f171b66767297390d22}
+      \strng{bibnamehash}{31291ab042e33f171b66767297390d22}
+      \strng{authorbibnamehash}{31291ab042e33f171b66767297390d22}
+      \strng{authornamehash}{41744135bb08888cbe877046d44e5982}
+      \strng{authorfullhash}{31291ab042e33f171b66767297390d22}
+      \field{extraname}{1}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{booktitle}{Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition}
+      \field{title}{SceneGraphFusion: Incremental 3D Scene Graph Prediction from RGB-D Sequences}
+      \field{year}{2021}
+      \field{pages}{7515\bibrangedash 7525}
+      \range{pages}{11}
     \endentry
     \entry{hughes2022hydra}{inproceedings}{}
       \name{author}{3}{}{%
@@ -348,8 +447,8 @@
       \strng{authorbibnamehash}{7ee3ae977ae11626f6d458a158a9a82c}
       \strng{authornamehash}{cab573102e0c1a29db33b2b744a636b6}
       \strng{authorfullhash}{7b9cd5791fbbfeb028e0e779c6a55f26}
-      \field{sortinit}{2}
-      \field{sortinithash}{8b555b3791beccb63322c22f3320aa9a}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
       \field{labelnamesource}{author}
       \field{labeltitlesource}{title}
       \field{booktitle}{2024 IEEE International Conference on Robotics and Automation}
@@ -400,8 +499,8 @@
       \strng{authorbibnamehash}{8e958fb6b87d1a13724693afcabb20ff}
       \strng{authornamehash}{adddb188b06ade48852f668a9ff8b8f5}
       \strng{authorfullhash}{8e958fb6b87d1a13724693afcabb20ff}
-      \field{sortinit}{2}
-      \field{sortinithash}{8b555b3791beccb63322c22f3320aa9a}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
       \field{labelnamesource}{author}
       \field{labeltitlesource}{title}
       \field{journaltitle}{IEEE Robotics and Automation Letters}
@@ -449,8 +548,8 @@
       \strng{authorbibnamehash}{c321d95ccac4f92536f0f1ed99f34d05}
       \strng{authornamehash}{4a195e02383364d4009f77ca22451e11}
       \strng{authorfullhash}{c321d95ccac4f92536f0f1ed99f34d05}
-      \field{sortinit}{2}
-      \field{sortinithash}{8b555b3791beccb63322c22f3320aa9a}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
       \field{labelnamesource}{author}
       \field{labeltitlesource}{title}
       \field{journaltitle}{Science Robotics}
@@ -513,8 +612,8 @@
       \strng{authorbibnamehash}{b91f6460d1f2070f06a33eb9d8b51646}
       \strng{authornamehash}{b4949d11292c3c6983ed178a0c8fda5a}
       \strng{authorfullhash}{b91f6460d1f2070f06a33eb9d8b51646}
-      \field{sortinit}{2}
-      \field{sortinithash}{8b555b3791beccb63322c22f3320aa9a}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
       \field{labelnamesource}{author}
       \field{labeltitlesource}{title}
       \field{journaltitle}{The International Journal of Robotics Research}
@@ -632,8 +731,8 @@
       \strng{authorbibnamehash}{6f71aa560eafb65f9d0dd143e09e5d5d}
       \strng{authornamehash}{1b6f0fa51a9106eb98e13f7b6196e48f}
       \strng{authorfullhash}{6f71aa560eafb65f9d0dd143e09e5d5d}
-      \field{sortinit}{3}
-      \field{sortinithash}{ad6fe7482ffbd7b9f99c9e8b5dccd3d7}
+      \field{sortinit}{2}
+      \field{sortinithash}{8b555b3791beccb63322c22f3320aa9a}
       \field{labelnamesource}{author}
       \field{labeltitlesource}{title}
       \field{booktitle}{Computer Safety, Reliability, and Security}
@@ -676,8 +775,8 @@
       \strng{authorbibnamehash}{0207c0848cdc10a80f5b71f387dfdf21}
       \strng{authornamehash}{2c98a92bd60a6491075dc7e0a60207ff}
       \strng{authorfullhash}{0207c0848cdc10a80f5b71f387dfdf21}
-      \field{sortinit}{3}
-      \field{sortinithash}{ad6fe7482ffbd7b9f99c9e8b5dccd3d7}
+      \field{sortinit}{2}
+      \field{sortinithash}{8b555b3791beccb63322c22f3320aa9a}
       \field{labelnamesource}{author}
       \field{labeltitlesource}{title}
       \field{journaltitle}{IEEE Transactions on Dependable and Secure Computing}
@@ -707,8 +806,8 @@
       \strng{authornamehash}{7058e4bd76f877c52b621c942b30613c}
       \strng{authorfullhash}{7058e4bd76f877c52b621c942b30613c}
       \field{extraname}{2}
-      \field{sortinit}{3}
-      \field{sortinithash}{ad6fe7482ffbd7b9f99c9e8b5dccd3d7}
+      \field{sortinit}{2}
+      \field{sortinithash}{8b555b3791beccb63322c22f3320aa9a}
       \field{labelnamesource}{author}
       \field{labeltitlesource}{title}
       \field{title}{ISO 10218-1:2025 Robotics -- Safety requirements -- Part 1: Industrial robots}
@@ -740,8 +839,8 @@
       \strng{authornamehash}{7058e4bd76f877c52b621c942b30613c}
       \strng{authorfullhash}{7058e4bd76f877c52b621c942b30613c}
       \field{extraname}{3}
-      \field{sortinit}{3}
-      \field{sortinithash}{ad6fe7482ffbd7b9f99c9e8b5dccd3d7}
+      \field{sortinit}{2}
+      \field{sortinithash}{8b555b3791beccb63322c22f3320aa9a}
       \field{labelnamesource}{author}
       \field{labeltitlesource}{title}
       \field{title}{ISO 10218-2:2025 Robotics -- Safety requirements -- Part 2: Industrial robot applications and robot cells}
@@ -773,8 +872,8 @@
       \strng{authornamehash}{7058e4bd76f877c52b621c942b30613c}
       \strng{authorfullhash}{7058e4bd76f877c52b621c942b30613c}
       \field{extraname}{4}
-      \field{sortinit}{3}
-      \field{sortinithash}{ad6fe7482ffbd7b9f99c9e8b5dccd3d7}
+      \field{sortinit}{2}
+      \field{sortinithash}{8b555b3791beccb63322c22f3320aa9a}
       \field{labelnamesource}{author}
       \field{labeltitlesource}{title}
       \field{title}{ISO/TS 15066:2016 Robots and robotic devices -- Collaborative robots}
@@ -805,8 +904,8 @@
       \strng{authorbibnamehash}{a1b813a6e85874b4c945aec2cdbea74c}
       \strng{authornamehash}{a1b813a6e85874b4c945aec2cdbea74c}
       \strng{authorfullhash}{a1b813a6e85874b4c945aec2cdbea74c}
-      \field{sortinit}{3}
-      \field{sortinithash}{ad6fe7482ffbd7b9f99c9e8b5dccd3d7}
+      \field{sortinit}{2}
+      \field{sortinithash}{8b555b3791beccb63322c22f3320aa9a}
       \field{labelnamesource}{author}
       \field{labeltitlesource}{title}
       \field{title}{Industry 5.0: Towards a sustainable, human-centric and resilient European industry}
@@ -875,8 +974,8 @@
       \strng{authorbibnamehash}{c5de07560862fe3e0d163394a2ae9d9f}
       \strng{authornamehash}{c5de07560862fe3e0d163394a2ae9d9f}
       \strng{authorfullhash}{c5de07560862fe3e0d163394a2ae9d9f}
-      \field{sortinit}{4}
-      \field{sortinithash}{9381316451d1b9788675a07e972a12a7}
+      \field{sortinit}{3}
+      \field{sortinithash}{ad6fe7482ffbd7b9f99c9e8b5dccd3d7}
       \field{labelnamesource}{author}
       \field{labeltitlesource}{title}
       \field{journaltitle}{IEEE Transactions on Automation Science and Engineering}
@@ -1016,8 +1115,8 @@
       \strng{authorbibnamehash}{721ec71a855c8818875c91cf21d15e1f}
       \strng{authornamehash}{6e123636292d5acb3e59a2dea095df77}
       \strng{authorfullhash}{d88292d711d29fae7152180f34a925ad}
-      \field{sortinit}{5}
-      \field{sortinithash}{20e9b4b0b173788c5dace24730f47d8c}
+      \field{sortinit}{4}
+      \field{sortinithash}{9381316451d1b9788675a07e972a12a7}
       \field{labelnamesource}{author}
       \field{labeltitlesource}{title}
       \field{journaltitle}{International Journal of Computer Vision}
@@ -1029,105 +1128,6 @@
       \verb{doi}
       \verb 10.1007/s11263-016-0981-7
       \endverb
-    \endentry
-    \entry{armeni2019threedscenegraph}{inproceedings}{}
-      \name{author}{7}{}{%
-        {{hash=60c30c11033d50a7830227e21d7de619}{%
-           family={Armeni},
-           familyi={A\bibinitperiod},
-           given={Iro},
-           giveni={I\bibinitperiod}}}%
-        {{hash=9e3c3454501b151b39c1719675d1a775}{%
-           family={He},
-           familyi={H\bibinitperiod},
-           given={Zhi-Yang},
-           giveni={Z\bibinithyphendelim Y\bibinitperiod}}}%
-        {{hash=d9806662b24ca486664faa2ddb093991}{%
-           family={Gwak},
-           familyi={G\bibinitperiod},
-           given={JunYoung},
-           giveni={J\bibinitperiod}}}%
-        {{hash=5c4d5bffbf12972d7fa07562ce912187}{%
-           family={Zamir},
-           familyi={Z\bibinitperiod},
-           given={Amir\bibnamedelima R.},
-           giveni={A\bibinitperiod\bibinitdelim R\bibinitperiod}}}%
-        {{hash=bedef3752e42cc8501a95a23af0db2f8}{%
-           family={Fischer},
-           familyi={F\bibinitperiod},
-           given={Martin},
-           giveni={M\bibinitperiod}}}%
-        {{hash=c75a5377b6dc5213831576e88ffe553c}{%
-           family={Malik},
-           familyi={M\bibinitperiod},
-           given={Jitendra},
-           giveni={J\bibinitperiod}}}%
-        {{hash=e29c20003a517abaaac28852301c03c2}{%
-           family={Savarese},
-           familyi={S\bibinitperiod},
-           given={Silvio},
-           giveni={S\bibinitperiod}}}%
-      }
-      \strng{namehash}{de3c515bc48296129d43d2159e554292}
-      \strng{fullhash}{e576700b771a7af1542547e6875e8de5}
-      \strng{bibnamehash}{e576700b771a7af1542547e6875e8de5}
-      \strng{authorbibnamehash}{e576700b771a7af1542547e6875e8de5}
-      \strng{authornamehash}{de3c515bc48296129d43d2159e554292}
-      \strng{authorfullhash}{e576700b771a7af1542547e6875e8de5}
-      \field{sortinit}{5}
-      \field{sortinithash}{20e9b4b0b173788c5dace24730f47d8c}
-      \field{labelnamesource}{author}
-      \field{labeltitlesource}{title}
-      \field{booktitle}{Proceedings of the IEEE/CVF International Conference on Computer Vision}
-      \field{title}{3D Scene Graph: A Structure for Unified Semantics, 3D Space, and Camera}
-      \field{year}{2019}
-      \field{pages}{5664\bibrangedash 5673}
-      \range{pages}{10}
-    \endentry
-    \entry{wu2021scenegraphfusion}{inproceedings}{}
-      \name{author}{5}{}{%
-        {{hash=34a56aa54c3702d3d9348e07e833f9da}{%
-           family={Wu},
-           familyi={W\bibinitperiod},
-           given={Shun-Cheng},
-           giveni={S\bibinithyphendelim C\bibinitperiod}}}%
-        {{hash=136914b01c417ab8f177ac1a322bdfa6}{%
-           family={Wald},
-           familyi={W\bibinitperiod},
-           given={Johanna},
-           giveni={J\bibinitperiod}}}%
-        {{hash=b7be7bb00eaa87f428d0b9d1fe8c2553}{%
-           family={Tateno},
-           familyi={T\bibinitperiod},
-           given={Keisuke},
-           giveni={K\bibinitperiod}}}%
-        {{hash=c107bbd317cd780c2aa7006dbe61d83f}{%
-           family={Navab},
-           familyi={N\bibinitperiod},
-           given={Nassir},
-           giveni={N\bibinitperiod}}}%
-        {{hash=e71e31ec8fee14d9e0a2df6e9a85f2c4}{%
-           family={Tombari},
-           familyi={T\bibinitperiod},
-           given={Federico},
-           giveni={F\bibinitperiod}}}%
-      }
-      \strng{namehash}{41744135bb08888cbe877046d44e5982}
-      \strng{fullhash}{31291ab042e33f171b66767297390d22}
-      \strng{bibnamehash}{31291ab042e33f171b66767297390d22}
-      \strng{authorbibnamehash}{31291ab042e33f171b66767297390d22}
-      \strng{authornamehash}{41744135bb08888cbe877046d44e5982}
-      \strng{authorfullhash}{31291ab042e33f171b66767297390d22}
-      \field{extraname}{1}
-      \field{sortinit}{5}
-      \field{sortinithash}{20e9b4b0b173788c5dace24730f47d8c}
-      \field{labelnamesource}{author}
-      \field{labeltitlesource}{title}
-      \field{booktitle}{Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition}
-      \field{title}{SceneGraphFusion: Incremental 3D Scene Graph Prediction from RGB-D Sequences}
-      \field{year}{2021}
-      \field{pages}{7515\bibrangedash 7525}
-      \range{pages}{11}
     \endentry
     \entry{deng2024opengraph}{article}{}
       \name{author}{7}{}{%
@@ -1258,8 +1258,8 @@
       \strng{authornamehash}{39a99ef1be8bdddae38686a0699d5b28}
       \strng{authorfullhash}{c16d99da6005e6bbe11665b39f0ce755}
       \field{extraname}{1}
-      \field{sortinit}{6}
-      \field{sortinithash}{b33bc299efb3c36abec520a4c896a66d}
+      \field{sortinit}{7}
+      \field{sortinithash}{108d0be1b1bee9773a1173443802c0a3}
       \field{labelnamesource}{author}
       \field{labeltitlesource}{title}
       \field{journaltitle}{IEEE Transactions on Pattern Analysis and Machine Intelligence}
@@ -1312,8 +1312,8 @@
       \strng{authorbibnamehash}{5949cce8587aaa584073114554b8cb7d}
       \strng{authornamehash}{85a01c7844076348ef51e88248410965}
       \strng{authorfullhash}{5949cce8587aaa584073114554b8cb7d}
-      \field{sortinit}{6}
-      \field{sortinithash}{b33bc299efb3c36abec520a4c896a66d}
+      \field{sortinit}{7}
+      \field{sortinithash}{108d0be1b1bee9773a1173443802c0a3}
       \field{labelnamesource}{author}
       \field{labeltitlesource}{title}
       \field{booktitle}{Proceedings of the IEEE Conference on Computer Vision and Pattern Recognition}
@@ -1395,8 +1395,8 @@
       \strng{authornamehash}{ae3509cef74d700bc72e166cef519778}
       \strng{authorfullhash}{35aa6f56cd021270d387680af0c2260a}
       \field{extraname}{1}
-      \field{sortinit}{7}
-      \field{sortinithash}{108d0be1b1bee9773a1173443802c0a3}
+      \field{sortinit}{9}
+      \field{sortinithash}{0a5ebc79d83c96b6579069544c73c7d4}
       \field{labelnamesource}{author}
       \field{labeltitlesource}{title}
       \field{eprintclass}{cs.CV}
@@ -1420,8 +1420,8 @@
       \strng{authorbibnamehash}{f275f2a55ee4abdf8875dce6987e2f5f}
       \strng{authornamehash}{f275f2a55ee4abdf8875dce6987e2f5f}
       \strng{authorfullhash}{f275f2a55ee4abdf8875dce6987e2f5f}
-      \field{sortinit}{7}
-      \field{sortinithash}{108d0be1b1bee9773a1173443802c0a3}
+      \field{sortinit}{9}
+      \field{sortinithash}{0a5ebc79d83c96b6579069544c73c7d4}
       \field{labelnamesource}{author}
       \field{labeltitlesource}{title}
       \field{title}{FastAPI Documentation}
@@ -1449,8 +1449,8 @@
       \strng{authorbibnamehash}{8eded225ab18d718e8607ff5e0101ebf}
       \strng{authornamehash}{8eded225ab18d718e8607ff5e0101ebf}
       \strng{authorfullhash}{8eded225ab18d718e8607ff5e0101ebf}
-      \field{sortinit}{8}
-      \field{sortinithash}{a231b008ebf0ecbe0b4d96dcc159445f}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
       \field{labelnamesource}{author}
       \field{labeltitlesource}{title}
       \field{title}{NanoSAM: A Distilled Segment Anything Model for Real-Time Inference on NVIDIA Jetson}
@@ -1479,8 +1479,8 @@
       \strng{authornamehash}{a2fe9051fe051f819bd739ef3e340377}
       \strng{authorfullhash}{a2fe9051fe051f819bd739ef3e340377}
       \field{extraname}{1}
-      \field{sortinit}{8}
-      \field{sortinithash}{a231b008ebf0ecbe0b4d96dcc159445f}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
       \field{labelnamesource}{author}
       \field{labeltitlesource}{title}
       \field{title}{NVIDIA TensorRT Documentation}
@@ -1565,8 +1565,8 @@
       \strng{authorbibnamehash}{0a3f6c4478b68f8b8711972b238e4acf}
       \strng{authornamehash}{d96316bc7578db680aba71d4226354c8}
       \strng{authorfullhash}{b8c06eaeb698f61fc96ff3e5570552ec}
-      \field{sortinit}{8}
-      \field{sortinithash}{a231b008ebf0ecbe0b4d96dcc159445f}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
       \field{labelnamesource}{author}
       \field{labeltitlesource}{title}
       \field{booktitle}{International Conference on Learning Representations}
@@ -1613,8 +1613,8 @@
       \strng{authornamehash}{6edb98fe38401d2fe4a026f5ce6e8451}
       \strng{authorfullhash}{720293b27fe84a23031231f283c72cd1}
       \field{extraname}{1}
-      \field{sortinit}{8}
-      \field{sortinithash}{a231b008ebf0ecbe0b4d96dcc159445f}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
       \field{labelnamesource}{author}
       \field{labeltitlesource}{title}
       \field{booktitle}{Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition}
@@ -1650,8 +1650,8 @@
       \strng{authorbibnamehash}{ffe4fa3a93a3b1a8ca1d3c8b76f864d7}
       \strng{authornamehash}{394c7f90c50c43b0c3394f0b9f423e53}
       \strng{authorfullhash}{ffe4fa3a93a3b1a8ca1d3c8b76f864d7}
-      \field{sortinit}{9}
-      \field{sortinithash}{0a5ebc79d83c96b6579069544c73c7d4}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
       \field{labelnamesource}{author}
       \field{labeltitlesource}{title}
       \field{booktitle}{NIPS Deep Learning and Representation Learning Workshop}
@@ -1703,8 +1703,8 @@
       \strng{authorbibnamehash}{32eb20e4a8403965e36ab3c0cba3da57}
       \strng{authornamehash}{b2d6324b7e4b443e3930ae6ae0e7ad13}
       \strng{authorfullhash}{32eb20e4a8403965e36ab3c0cba3da57}
-      \field{sortinit}{9}
-      \field{sortinithash}{0a5ebc79d83c96b6579069544c73c7d4}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
       \field{labelnamesource}{author}
       \field{labeltitlesource}{title}
       \field{journaltitle}{arXiv preprint arXiv:2306.14289}
@@ -1756,8 +1756,8 @@
       \strng{authornamehash}{5787777f45a24870423cfa4c9aa446c2}
       \strng{authorfullhash}{423899383cf07a47bef84f880cf3cbf3}
       \field{extraname}{2}
-      \field{sortinit}{9}
-      \field{sortinithash}{0a5ebc79d83c96b6579069544c73c7d4}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
       \field{labelnamesource}{author}
       \field{labeltitlesource}{title}
       \field{booktitle}{European Conference on Computer Vision}
@@ -1796,8 +1796,8 @@
       \strng{authornamehash}{6edb98fe38401d2fe4a026f5ce6e8451}
       \strng{authorfullhash}{42c4b52dc3a62cebabbc11c73e1afb53}
       \field{extraname}{2}
-      \field{sortinit}{9}
-      \field{sortinithash}{0a5ebc79d83c96b6579069544c73c7d4}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
       \field{labelnamesource}{author}
       \field{labeltitlesource}{title}
       \field{booktitle}{Proceedings of the IEEE Conference on Computer Vision and Pattern Recognition}
@@ -1858,8 +1858,8 @@
       \strng{authorbibnamehash}{efa664e154982dfbb2d86b95a77d1448}
       \strng{authornamehash}{3b7e00bc88d7aca4d4d5ddb8c252e36c}
       \strng{authorfullhash}{efa664e154982dfbb2d86b95a77d1448}
-      \field{sortinit}{9}
-      \field{sortinithash}{0a5ebc79d83c96b6579069544c73c7d4}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
       \field{labelnamesource}{author}
       \field{labeltitlesource}{title}
       \field{booktitle}{European Conference on Computer Vision}
@@ -1882,8 +1882,8 @@
       \strng{authorbibnamehash}{2e7489c001c33b64b64d65458065bd5c}
       \strng{authornamehash}{2e7489c001c33b64b64d65458065bd5c}
       \strng{authorfullhash}{2e7489c001c33b64b64d65458065bd5c}
-      \field{sortinit}{9}
-      \field{sortinithash}{0a5ebc79d83c96b6579069544c73c7d4}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
       \field{labelnamesource}{author}
       \field{labeltitlesource}{title}
       \field{journaltitle}{The Annals of Mathematical Statistics}
@@ -2215,6 +2215,78 @@
       \field{volume}{36}
       \field{year}{2023}
     \endentry
+    \entry{brown2020fewshot}{inproceedings}{}
+      \true{moreauthor}
+      \true{morelabelname}
+      \name{author}{10}{}{%
+        {{hash=7c16e8d36475e58d4f2d161e6ecb7704}{%
+           family={Brown},
+           familyi={B\bibinitperiod},
+           given={Tom\bibnamedelima B.},
+           giveni={T\bibinitperiod\bibinitdelim B\bibinitperiod}}}%
+        {{hash=d4543c3bcd6aaf414da4296b349603e5}{%
+           family={Mann},
+           familyi={M\bibinitperiod},
+           given={Benjamin},
+           giveni={B\bibinitperiod}}}%
+        {{hash=9ac58bd43db2434e8e1ffd6182c3fcda}{%
+           family={Ryder},
+           familyi={R\bibinitperiod},
+           given={Nick},
+           giveni={N\bibinitperiod}}}%
+        {{hash=9ed243177743da3e650f1cff6376bb3c}{%
+           family={Subbiah},
+           familyi={S\bibinitperiod},
+           given={Melanie},
+           giveni={M\bibinitperiod}}}%
+        {{hash=9e85370e215d552f72c95a2b63a37802}{%
+           family={Kaplan},
+           familyi={K\bibinitperiod},
+           given={Jared},
+           giveni={J\bibinitperiod}}}%
+        {{hash=4164e43d8cf919f5e3f8d80f5ea23f36}{%
+           family={Dhariwal},
+           familyi={D\bibinitperiod},
+           given={Prafulla},
+           giveni={P\bibinitperiod}}}%
+        {{hash=4ca421ceeb5b516dd8fc64bea5a23f2a}{%
+           family={Neelakantan},
+           familyi={N\bibinitperiod},
+           given={Arvind},
+           giveni={A\bibinitperiod}}}%
+        {{hash=ab5d7d7b9cfeaad635c4a60e8950d7dd}{%
+           family={Shyam},
+           familyi={S\bibinitperiod},
+           given={Pranav},
+           giveni={P\bibinitperiod}}}%
+        {{hash=3c1d9a663596faaf544c1a65aac581be}{%
+           family={Sastry},
+           familyi={S\bibinitperiod},
+           given={Girish},
+           giveni={G\bibinitperiod}}}%
+        {{hash=1e84eff933be9f4887bf369cf181bf12}{%
+           family={Askell},
+           familyi={A\bibinitperiod},
+           given={Amanda},
+           giveni={A\bibinitperiod}}}%
+      }
+      \strng{namehash}{0884233a667161739ddd01569813457f}
+      \strng{fullhash}{7461595e3e0fb4884afbe72c86096e60}
+      \strng{bibnamehash}{7461595e3e0fb4884afbe72c86096e60}
+      \strng{authorbibnamehash}{7461595e3e0fb4884afbe72c86096e60}
+      \strng{authornamehash}{0884233a667161739ddd01569813457f}
+      \strng{authorfullhash}{7461595e3e0fb4884afbe72c86096e60}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{booktitle}{Advances in Neural Information Processing Systems}
+      \field{title}{Language Models are Few-Shot Learners}
+      \field{volume}{33}
+      \field{year}{2020}
+      \field{pages}{1877\bibrangedash 1901}
+      \range{pages}{25}
+    \endentry
     \entry{li2023pope}{inproceedings}{}
       \name{author}{6}{}{%
         {{hash=de4f40f58ec11067811bb3cfff116450}{%
@@ -2314,76 +2386,6 @@
       \field{labeltitlesource}{title}
       \field{booktitle}{International Conference on Learning Representations}
       \field{title}{Can {LLMs} Express Their Uncertainty? An Empirical Evaluation of Confidence Elicitation in {LLMs}}
-      \field{year}{2024}
-    \endentry
-    \entry{wang2024qwen2vl}{article}{}
-      \true{moreauthor}
-      \true{morelabelname}
-      \name{author}{10}{}{%
-        {{hash=c26cc02bbb5db725a2c79cb200894d76}{%
-           family={Wang},
-           familyi={W\bibinitperiod},
-           given={Peng},
-           giveni={P\bibinitperiod}}}%
-        {{hash=57a8adba5cc2bab3f31533e0cecc106b}{%
-           family={Bai},
-           familyi={B\bibinitperiod},
-           given={Shuai},
-           giveni={S\bibinitperiod}}}%
-        {{hash=158e59f864e05ae9b9e387849a705a89}{%
-           family={Tan},
-           familyi={T\bibinitperiod},
-           given={Sinan},
-           giveni={S\bibinitperiod}}}%
-        {{hash=be21ceb52b7089f735f8f579b1a18cb6}{%
-           family={Wang},
-           familyi={W\bibinitperiod},
-           given={Shijie},
-           giveni={S\bibinitperiod}}}%
-        {{hash=bdbfd000a8f63f447f8d94b01d0a95a6}{%
-           family={Fan},
-           familyi={F\bibinitperiod},
-           given={Zhihao},
-           giveni={Z\bibinitperiod}}}%
-        {{hash=dd935a128aad343ed15dbb47a481d356}{%
-           family={Bai},
-           familyi={B\bibinitperiod},
-           given={Jinze},
-           giveni={J\bibinitperiod}}}%
-        {{hash=2cf5911274cca6a4856373ca4ffc5553}{%
-           family={Chen},
-           familyi={C\bibinitperiod},
-           given={Keqin},
-           giveni={K\bibinitperiod}}}%
-        {{hash=1f6b77a91e6aabb330a12dacbb1afaca}{%
-           family={Liu},
-           familyi={L\bibinitperiod},
-           given={Xuejing},
-           giveni={X\bibinitperiod}}}%
-        {{hash=3285d4d1e4e3d71cbf6f1d7292205da4}{%
-           family={Wang},
-           familyi={W\bibinitperiod},
-           given={Jialin},
-           giveni={J\bibinitperiod}}}%
-        {{hash=a2d8dc14e742896356083652423f2f70}{%
-           family={Ge},
-           familyi={G\bibinitperiod},
-           given={Wenbin},
-           giveni={W\bibinitperiod}}}%
-      }
-      \strng{namehash}{1945ae4f24598c69c95ba36c072b63da}
-      \strng{fullhash}{22d2ddbb297085cc8bff47ebda6194e8}
-      \strng{bibnamehash}{22d2ddbb297085cc8bff47ebda6194e8}
-      \strng{authorbibnamehash}{22d2ddbb297085cc8bff47ebda6194e8}
-      \strng{authornamehash}{1945ae4f24598c69c95ba36c072b63da}
-      \strng{authorfullhash}{22d2ddbb297085cc8bff47ebda6194e8}
-      \field{extraname}{2}
-      \field{sortinit}{1}
-      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
-      \field{labelnamesource}{author}
-      \field{labeltitlesource}{title}
-      \field{journaltitle}{arXiv preprint arXiv:2409.12191}
-      \field{title}{{Qwen2-VL}: Enhancing Vision-Language Model's Perception of the World at Any Resolution}
       \field{year}{2024}
     \endentry
     \entry{bai2025qwen25vl}{article}{}
@@ -2594,6 +2596,110 @@
       \verb https://qwen.ai/blog?id=qwen3.5
       \endverb
     \endentry
+    \entry{wang2024qwen2vl}{article}{}
+      \true{moreauthor}
+      \true{morelabelname}
+      \name{author}{10}{}{%
+        {{hash=c26cc02bbb5db725a2c79cb200894d76}{%
+           family={Wang},
+           familyi={W\bibinitperiod},
+           given={Peng},
+           giveni={P\bibinitperiod}}}%
+        {{hash=57a8adba5cc2bab3f31533e0cecc106b}{%
+           family={Bai},
+           familyi={B\bibinitperiod},
+           given={Shuai},
+           giveni={S\bibinitperiod}}}%
+        {{hash=158e59f864e05ae9b9e387849a705a89}{%
+           family={Tan},
+           familyi={T\bibinitperiod},
+           given={Sinan},
+           giveni={S\bibinitperiod}}}%
+        {{hash=be21ceb52b7089f735f8f579b1a18cb6}{%
+           family={Wang},
+           familyi={W\bibinitperiod},
+           given={Shijie},
+           giveni={S\bibinitperiod}}}%
+        {{hash=bdbfd000a8f63f447f8d94b01d0a95a6}{%
+           family={Fan},
+           familyi={F\bibinitperiod},
+           given={Zhihao},
+           giveni={Z\bibinitperiod}}}%
+        {{hash=dd935a128aad343ed15dbb47a481d356}{%
+           family={Bai},
+           familyi={B\bibinitperiod},
+           given={Jinze},
+           giveni={J\bibinitperiod}}}%
+        {{hash=2cf5911274cca6a4856373ca4ffc5553}{%
+           family={Chen},
+           familyi={C\bibinitperiod},
+           given={Keqin},
+           giveni={K\bibinitperiod}}}%
+        {{hash=1f6b77a91e6aabb330a12dacbb1afaca}{%
+           family={Liu},
+           familyi={L\bibinitperiod},
+           given={Xuejing},
+           giveni={X\bibinitperiod}}}%
+        {{hash=3285d4d1e4e3d71cbf6f1d7292205da4}{%
+           family={Wang},
+           familyi={W\bibinitperiod},
+           given={Jialin},
+           giveni={J\bibinitperiod}}}%
+        {{hash=a2d8dc14e742896356083652423f2f70}{%
+           family={Ge},
+           familyi={G\bibinitperiod},
+           given={Wenbin},
+           giveni={W\bibinitperiod}}}%
+      }
+      \strng{namehash}{1945ae4f24598c69c95ba36c072b63da}
+      \strng{fullhash}{22d2ddbb297085cc8bff47ebda6194e8}
+      \strng{bibnamehash}{22d2ddbb297085cc8bff47ebda6194e8}
+      \strng{authorbibnamehash}{22d2ddbb297085cc8bff47ebda6194e8}
+      \strng{authornamehash}{1945ae4f24598c69c95ba36c072b63da}
+      \strng{authorfullhash}{22d2ddbb297085cc8bff47ebda6194e8}
+      \field{extraname}{2}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{arXiv preprint arXiv:2409.12191}
+      \field{title}{{Qwen2-VL}: Enhancing Vision-Language Model's Perception of the World at Any Resolution}
+      \field{year}{2024}
+    \endentry
+    \entry{llamacpp}{online}{}
+      \name{author}{2}{}{%
+        {{hash=04310eba93e5dc1c0adb659291d1aeca}{%
+           family={Gerganov},
+           familyi={G\bibinitperiod},
+           given={Georgi},
+           giveni={G\bibinitperiod}}}%
+        {{hash=3879ef7a3d22ff061fe4ac6a2b338424}{%
+           family={{llama.cpp contributors}},
+           familyi={l\bibinitperiod}}}%
+      }
+      \strng{namehash}{b5c1f0e5e1a9fc3296ca943462c5289b}
+      \strng{fullhash}{b5c1f0e5e1a9fc3296ca943462c5289b}
+      \strng{bibnamehash}{b5c1f0e5e1a9fc3296ca943462c5289b}
+      \strng{authorbibnamehash}{b5c1f0e5e1a9fc3296ca943462c5289b}
+      \strng{authornamehash}{b5c1f0e5e1a9fc3296ca943462c5289b}
+      \strng{authorfullhash}{b5c1f0e5e1a9fc3296ca943462c5289b}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{llama.cpp: {LLM} Inference in {C/C++}}
+      \field{urlday}{11}
+      \field{urlmonth}{10}
+      \field{urlyear}{2026}
+      \field{year}{2026}
+      \field{urldateera}{ce}
+      \verb{urlraw}
+      \verb https://github.com/ggml-org/llama.cpp
+      \endverb
+      \verb{url}
+      \verb https://github.com/ggml-org/llama.cpp
+      \endverb
+    \endentry
     \entry{artificialanalysis2026qwen35}{online}{}
       \name{author}{1}{}{%
         {{hash=60a0f8adc747278c54843aa94bef2613}{%
@@ -2711,6 +2817,40 @@
       \verb 10.1109/ICPR.2000.903548
       \endverb
     \endentry
+    \entry{shtedritski2023redcircle}{inproceedings}{}
+      \name{author}{3}{}{%
+        {{hash=95b48178873be2916977b52b5ae6b82c}{%
+           family={Shtedritski},
+           familyi={S\bibinitperiod},
+           given={Aleksandar},
+           giveni={A\bibinitperiod}}}%
+        {{hash=38653b91e9827bc3f88fb8756615d1b2}{%
+           family={Rupprecht},
+           familyi={R\bibinitperiod},
+           given={Christian},
+           giveni={C\bibinitperiod}}}%
+        {{hash=85ab53268da1006b51b453d57d3566f2}{%
+           family={Vedaldi},
+           familyi={V\bibinitperiod},
+           given={Andrea},
+           giveni={A\bibinitperiod}}}%
+      }
+      \strng{namehash}{2d0a5c8498aa47d2c89afd1278e8057f}
+      \strng{fullhash}{d5a2e1a0efef8eca3c2abe71bd52a858}
+      \strng{bibnamehash}{d5a2e1a0efef8eca3c2abe71bd52a858}
+      \strng{authorbibnamehash}{d5a2e1a0efef8eca3c2abe71bd52a858}
+      \strng{authornamehash}{2d0a5c8498aa47d2c89afd1278e8057f}
+      \strng{authorfullhash}{d5a2e1a0efef8eca3c2abe71bd52a858}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{booktitle}{Proceedings of the IEEE/CVF International Conference on Computer Vision}
+      \field{title}{What does {CLIP} know about a red circle? Visual prompt engineering for {VLMs}}
+      \field{year}{2023}
+      \field{pages}{11987\bibrangedash 11997}
+      \range{pages}{11}
+    \endentry
     \entry{intel_realsense_d455}{online}{}
       \name{author}{1}{}{%
         {{hash=b7f0fb90e404efb48f8a85a517dec3c9}{%
@@ -2769,38 +2909,106 @@
       \verb https://www.unitree.com/go1
       \endverb
     \endentry
-    \entry{llamacpp}{online}{}
-      \name{author}{2}{}{%
-        {{hash=04310eba93e5dc1c0adb659291d1aeca}{%
-           family={Gerganov},
+    \entry{quigley2009ros}{inproceedings}{}
+      \name{author}{8}{}{%
+        {{hash=9404eebbe5c52f5580a6f6515ebcbb80}{%
+           family={Quigley},
+           familyi={Q\bibinitperiod},
+           given={Morgan},
+           giveni={M\bibinitperiod}}}%
+        {{hash=03be3bc097356f7d1ec26652c7045241}{%
+           family={Conley},
+           familyi={C\bibinitperiod},
+           given={Ken},
+           giveni={K\bibinitperiod}}}%
+        {{hash=a8ad4a5f43253f69552460c946e34e49}{%
+           family={Gerkey},
            familyi={G\bibinitperiod},
-           given={Georgi},
-           giveni={G\bibinitperiod}}}%
-        {{hash=3879ef7a3d22ff061fe4ac6a2b338424}{%
-           family={{llama.cpp contributors}},
-           familyi={l\bibinitperiod}}}%
+           given={Brian},
+           giveni={B\bibinitperiod}}}%
+        {{hash=960c70f75f497debf10c247f8076241e}{%
+           family={Faust},
+           familyi={F\bibinitperiod},
+           given={Josh},
+           giveni={J\bibinitperiod}}}%
+        {{hash=0d11ace6e44e4742ea1692d7ddf4819e}{%
+           family={Foote},
+           familyi={F\bibinitperiod},
+           given={Tully},
+           giveni={T\bibinitperiod}}}%
+        {{hash=fae0a680822c97400d0807bb44b87838}{%
+           family={Leibs},
+           familyi={L\bibinitperiod},
+           given={Jeremy},
+           giveni={J\bibinitperiod}}}%
+        {{hash=1afca7d350a45f78259bb8af3f168e7d}{%
+           family={Wheeler},
+           familyi={W\bibinitperiod},
+           given={Rob},
+           giveni={R\bibinitperiod}}}%
+        {{hash=49e889356ff39df159461bc2895c7e16}{%
+           family={Ng},
+           familyi={N\bibinitperiod},
+           given={Andrew\bibnamedelima Y.},
+           giveni={A\bibinitperiod\bibinitdelim Y\bibinitperiod}}}%
       }
-      \strng{namehash}{b5c1f0e5e1a9fc3296ca943462c5289b}
-      \strng{fullhash}{b5c1f0e5e1a9fc3296ca943462c5289b}
-      \strng{bibnamehash}{b5c1f0e5e1a9fc3296ca943462c5289b}
-      \strng{authorbibnamehash}{b5c1f0e5e1a9fc3296ca943462c5289b}
-      \strng{authornamehash}{b5c1f0e5e1a9fc3296ca943462c5289b}
-      \strng{authorfullhash}{b5c1f0e5e1a9fc3296ca943462c5289b}
-      \field{sortinit}{1}
-      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \strng{namehash}{b774a9d43f5be3e4c87661f157618116}
+      \strng{fullhash}{a91a45c430d95c385cb29e58b6b9fd6e}
+      \strng{bibnamehash}{a91a45c430d95c385cb29e58b6b9fd6e}
+      \strng{authorbibnamehash}{a91a45c430d95c385cb29e58b6b9fd6e}
+      \strng{authornamehash}{b774a9d43f5be3e4c87661f157618116}
+      \strng{authorfullhash}{a91a45c430d95c385cb29e58b6b9fd6e}
+      \field{sortinit}{2}
+      \field{sortinithash}{8b555b3791beccb63322c22f3320aa9a}
       \field{labelnamesource}{author}
       \field{labeltitlesource}{title}
-      \field{title}{llama.cpp: {LLM} Inference in {C/C++}}
+      \field{booktitle}{ICRA Workshop on Open Source Software}
+      \field{title}{ROS: An Open-Source Robot Operating System}
+      \field{year}{2009}
+    \endentry
+    \entry{intel_d400_tuning}{report}{}
+      \name{author}{3}{}{%
+        {{hash=81e82c706525a3feccc93af8e18804d6}{%
+           family={Grunnet-Jepsen},
+           familyi={G\bibinithyphendelim J\bibinitperiod},
+           given={Anders},
+           giveni={A\bibinitperiod}}}%
+        {{hash=9bc908dfa97875f240d5f02a09732465}{%
+           family={Sweetser},
+           familyi={S\bibinitperiod},
+           given={John\bibnamedelima N.},
+           giveni={J\bibinitperiod\bibinitdelim N\bibinitperiod}}}%
+        {{hash=2a3dc3e374b1f938014cddab1a152d83}{%
+           family={Woodfill},
+           familyi={W\bibinitperiod},
+           given={John},
+           giveni={J\bibinitperiod}}}%
+      }
+      \list{institution}{1}{%
+        {Intel Corporation}%
+      }
+      \strng{namehash}{95a2e7f2eaac6dbe3a5b59358fdc9e6d}
+      \strng{fullhash}{8fcd08e7004ec2faf6d71e605ffdbd17}
+      \strng{bibnamehash}{8fcd08e7004ec2faf6d71e605ffdbd17}
+      \strng{authorbibnamehash}{8fcd08e7004ec2faf6d71e605ffdbd17}
+      \strng{authornamehash}{95a2e7f2eaac6dbe3a5b59358fdc9e6d}
+      \strng{authorfullhash}{8fcd08e7004ec2faf6d71e605ffdbd17}
+      \field{sortinit}{2}
+      \field{sortinithash}{8b555b3791beccb63322c22f3320aa9a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{Best-Known-Methods for Tuning {Intel} {RealSense} {D400} Depth Cameras for Best Performance}
+      \field{type}{White Paper}
       \field{urlday}{11}
       \field{urlmonth}{10}
       \field{urlyear}{2026}
-      \field{year}{2026}
+      \field{year}{2018}
       \field{urldateera}{ce}
       \verb{urlraw}
-      \verb https://github.com/ggml-org/llama.cpp
+      \verb https://dev.intelrealsense.com/docs/tuning-depth-cameras-for-best-performance
       \endverb
       \verb{url}
-      \verb https://github.com/ggml-org/llama.cpp
+      \verb https://dev.intelrealsense.com/docs/tuning-depth-cameras-for-best-performance
       \endverb
     \endentry
     \entry{kirillov2019panoptic}{inproceedings}{}
@@ -2838,8 +3046,8 @@
       \strng{authornamehash}{ae3509cef74d700bc72e166cef519778}
       \strng{authorfullhash}{5cb8b3e1d99942e5b3b022a11f5c4aa0}
       \field{extraname}{2}
-      \field{sortinit}{1}
-      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{sortinit}{2}
+      \field{sortinithash}{8b555b3791beccb63322c22f3320aa9a}
       \field{labelnamesource}{author}
       \field{labeltitlesource}{title}
       \field{booktitle}{Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)}
@@ -2862,8 +3070,8 @@
       \strng{authornamehash}{a2fe9051fe051f819bd739ef3e340377}
       \strng{authorfullhash}{a2fe9051fe051f819bd739ef3e340377}
       \field{extraname}{2}
-      \field{sortinit}{1}
-      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{sortinit}{2}
+      \field{sortinithash}{8b555b3791beccb63322c22f3320aa9a}
       \field{labelnamesource}{author}
       \field{labeltitlesource}{title}
       \field{title}{Jetson Thor: Advanced AI for Physical Robotics}
@@ -2892,8 +3100,8 @@
       \strng{authornamehash}{a2fe9051fe051f819bd739ef3e340377}
       \strng{authorfullhash}{a2fe9051fe051f819bd739ef3e340377}
       \field{extraname}{3}
-      \field{sortinit}{1}
-      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{sortinit}{2}
+      \field{sortinithash}{8b555b3791beccb63322c22f3320aa9a}
       \field{labelnamesource}{author}
       \field{labeltitlesource}{title}
       \field{title}{Jetson AGX Orin for Next-Gen Robotics}
