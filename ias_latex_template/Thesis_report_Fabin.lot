@@ -1,16 +1,16 @@
 \babel@toc {english}{}\relax 
 \addvspace {10\p@ }
 \addvspace {10\p@ }
-\contentsline {table}{\numberline {2.1}{\ignorespaces Comparison of the existing spatial scene graph approaches.}}{11}{table.caption.11}%
-\contentsline {table}{\numberline {2.2}{\ignorespaces Latency and accuracy of NanoSAM and related models}}{20}{table.caption.15}%
-\contentsline {table}{\numberline {2.3}{\ignorespaces Release history of the open-weight Qwen VLMs.}}{26}{table.caption.17}%
+\contentsline {table}{\numberline {2.1}{\ignorespaces Comparison of the existing spatial scene graph approaches.}}{12}{table.caption.11}%
+\contentsline {table}{\numberline {2.2}{\ignorespaces Latency and accuracy of NanoSAM and related models}}{21}{table.caption.15}%
+\contentsline {table}{\numberline {2.3}{\ignorespaces Release history of the open-weight Qwen VLMs.}}{27}{table.caption.17}%
 \addvspace {10\p@ }
-\contentsline {table}{\numberline {3.1}{\ignorespaces Information exchanged between the components of the framework.}}{32}{table.caption.20}%
-\contentsline {table}{\numberline {3.2}{\ignorespaces Differences in the treatment of static and dynamic objects.}}{45}{table.caption.25}%
+\contentsline {table}{\numberline {3.1}{\ignorespaces Information exchanged between the components of the framework.}}{33}{table.caption.20}%
+\contentsline {table}{\numberline {3.2}{\ignorespaces Differences in the treatment of static and dynamic objects.}}{46}{table.caption.25}%
 \addvspace {10\p@ }
-\contentsline {table}{\numberline {4.1}{\ignorespaces Limitations encountered during the Go1 data-collection campaign.}}{50}{table.caption.26}%
+\contentsline {table}{\numberline {4.1}{\ignorespaces Limitations encountered during the Go1 data-collection campaign.}}{51}{table.caption.26}%
 \addvspace {10\p@ }
-\contentsline {table}{\numberline {5.1}{\ignorespaces Edges in the visualisation. $^{*}$Completed by the Fuser where missing, if no wall lies between the nodes (Section~\ref {subsec:method_graph_fusion}).}}{70}{table.caption.37}%
+\contentsline {table}{\numberline {5.1}{\ignorespaces Edges in the visualisation. $^{*}$Completed by the Fuser where missing, if no wall lies between the nodes (Section~\ref {subsec:method_graph_fusion}).}}{71}{table.caption.37}%
 \addvspace {10\p@ }
 \addvspace {10\p@ }
 \addvspace {10\p@ }
