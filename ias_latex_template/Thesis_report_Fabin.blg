@@ -1,15 +1,15 @@
 [0] Config.pm:307> INFO - This is Biber 2.19
 [0] Config.pm:310> INFO - Logfile is 'Thesis_report_Fabin.blg'
-[50] biber:340> INFO - === Tue Dec  8, 2026, 23:49:48
-[61] Biber.pm:419> INFO - Reading 'Thesis_report_Fabin.bcf'
-[124] Biber.pm:979> INFO - Found 64 citekeys in bib section 0
-[132] Biber.pm:4419> INFO - Processing section 0
-[139] Biber.pm:4610> INFO - Looking for bibtex file 'bibliography.bib' for section 0
-[141] bibtex.pm:1713> INFO - LaTeX decoding ...
-[174] bibtex.pm:1519> INFO - Found BibTeX data source 'bibliography.bib'
-[568] UCollate.pm:68> INFO - Overriding locale 'en-US' defaults 'normalization = NFD' with 'normalization = prenormalized'
-[569] UCollate.pm:68> INFO - Overriding locale 'en-US' defaults 'variable = shifted' with 'variable = non-ignorable'
-[569] Biber.pm:4239> INFO - Sorting list 'none/global//global/global' of type 'entry' with template 'none' and locale 'en-US'
-[569] Biber.pm:4245> INFO - No sort tailoring available for locale 'en-US'
-[595] bbl.pm:660> INFO - Writing 'Thesis_report_Fabin.bbl' with encoding 'UTF-8'
-[615] bbl.pm:763> INFO - Output to Thesis_report_Fabin.bbl
+[53] biber:340> INFO - === Wed Dec  9, 2026, 22:21:10
+[63] Biber.pm:419> INFO - Reading 'Thesis_report_Fabin.bcf'
+[127] Biber.pm:979> INFO - Found 72 citekeys in bib section 0
+[135] Biber.pm:4419> INFO - Processing section 0
+[142] Biber.pm:4610> INFO - Looking for bibtex file 'bibliography.bib' for section 0
+[144] bibtex.pm:1713> INFO - LaTeX decoding ...
+[180] bibtex.pm:1519> INFO - Found BibTeX data source 'bibliography.bib'
+[601] UCollate.pm:68> INFO - Overriding locale 'en-US' defaults 'normalization = NFD' with 'normalization = prenormalized'
+[601] UCollate.pm:68> INFO - Overriding locale 'en-US' defaults 'variable = shifted' with 'variable = non-ignorable'
+[601] Biber.pm:4239> INFO - Sorting list 'none/global//global/global' of type 'entry' with template 'none' and locale 'en-US'
+[601] Biber.pm:4245> INFO - No sort tailoring available for locale 'en-US'
+[629] bbl.pm:660> INFO - Writing 'Thesis_report_Fabin.bbl' with encoding 'UTF-8'
+[651] bbl.pm:763> INFO - Output to Thesis_report_Fabin.bbl
