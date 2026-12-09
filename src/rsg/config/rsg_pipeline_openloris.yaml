@@ -521,13 +521,16 @@ phase1:                                                                         
     result_validation:
       min_label_confidence: 0.76                                                                    # Reject weak VLM labels before they enter memory or the fused graph. Set above 0.70 so the whiteboard-vs-wall confusion case, which commits at only 0.7 confidence, is rejected rather than admitted.
       min_mobility_confidence: 0.70                                                                  # Preserve the label but convert weak mobility decisions to unknown.
-      dynamic_label_hints:                                                                           # Correct contradictory static/unknown results for clear human, animal, and mobile-robot labels.
-        [person, human, man, woman, child, pedestrian, dog, cat, animal, horse, bird, mobile_robot, robot_dog, agv, amr, drone]
-      static_label_hints:                                                                            # Correct contradictory dynamic results for clear static-object labels.
-          [chair, office_chair, wheelchair, table, desk, door, window, wall,
-   floor, ceiling, curtain, fan, robot_arm, cabinet, bookshelf, shelf,
-   sofa, bed, computer_monitor, television, potted_plant, rug, cup,
-   refrigerator, microwave, washing_machine, lamp]
+      dynamic_label_hints: []                                                                        # Empty: the reported mobility class is not corrected from the label.
+      static_label_hints: []                                                                         # Empty: the reported mobility class is not corrected from the label.
+      # previous lists (mobility correction from labels, disabled):
+      #   dynamic_label_hints:                                                                           # Correct contradictory static/unknown results for clear human, animal, and mobile-robot labels.
+      #   [person, human, man, woman, child, pedestrian, dog, cat, animal, horse, bird, mobile_robot, robot_dog, agv, amr, drone]
+      #   static_label_hints:                                                                            # Correct contradictory dynamic results for clear static-object labels.
+      #   [chair, office_chair, wheelchair, table, desk, door, window, wall,
+      #   floor, ceiling, curtain, fan, robot_arm, cabinet, bookshelf, shelf,
+      #   sofa, bed, computer_monitor, television, potted_plant, rug, cup,
+      #   refrigerator, microwave, washing_machine, lamp]
     crop_context_ratio: 0.25                                                                         # Fraction of extra context added around the crop before strong grayscale dimming is applied.
     min_crop_area_px: 6000                                                                           # Normal immediate-dispatch crop area, matching phase1.sam.min_mask_pixels. Smaller objects may still use the bounded fallback below.
     min_crop_short_side_px: 40                                                                       # Normal immediate-dispatch short-side threshold in original RGB pixels.

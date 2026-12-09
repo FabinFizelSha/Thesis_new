@@ -11,7 +11,7 @@
 
 {\small
 
-The framework combines software developed in this thesis with three existing components. The part developed in this thesis consists of three ROS~2~\cite{macenski2022ros2} nodes: the preprocessor, the Phase~1 semantic coordinator, and the scene graph fuser. The three existing components run as separate processes. Two of them are used without modification: a Chroma vector database~\cite{chroma2026docs}, which stores the visual memory used for retrieval, and local inference servers that run the VLM Qwen3.5-4B~\cite{qwen2026qwen35} for object labelling. The third component, Hydra~\cite{hughes2022hydra}, builds the layered 3D scene graph with its mesh, object, place, and room layers. Instead of semantic classes, Hydra is configured with a label space of numbered slots, so that the identity of each object is decided by Phase~1 and Hydra only has to cluster the geometry belonging to each slot. In addition, its code is changed in three respects:\par}
+The framework combines software developed in this thesis with three existing components. The part developed in this thesis consists of three ROS~2~\cite{macenski2022ros2} nodes: the preprocessor, the Phase~1 semantic coordinator, and the scene graph fuser. The three existing components run as separate processes. Two of them are used without modification: a Chroma vector database~\cite{chroma2026docs}, which stores the visual memory used for retrieval, and local inference servers that run the VLM Qwen3.5-4B~\cite{qwen2026qwen35} for object labelling. The third component, Hydra, builds the layered 3D scene graph with its mesh, object, place, and room layers. Instead of semantic classes, Hydra is configured with a label space of numbered slots, so that the identity of each object is decided by Phase~1 and Hydra only has to cluster the geometry belonging to each slot. In addition, its code is changed in three respects:\par}
 
 \begin{enumerate}
     \item {\small \textbf{No weight for the background label.} The background label (label~0) no longer accumulates weight in Hydra's semantic integration. A voxel that has only been observed as background therefore remains undetermined, while the competition between object slots is unaffected. This is necessary because segmentation often detects an object only after it has been seen in several frames, so that its voxels are first observed as background. Since Hydra accumulates semantic evidence without decay, this early background evidence would give the background label a lasting head start, the object's slot could never prevail, and the object would never form a node in the graph.\par}
@@ -74,7 +74,7 @@ On the asynchronous path, the coordinator assigns a semantic label to each track
 
 {\small The architecture follows from a single underlying problem. Spatial mapping must keep pace with the camera, whereas open-vocabulary identification relies on a VLM whose inference takes far longer than the interval between two frames. The baseline coupled both in one per-frame loop, so that the slowest component determined the update rate of the entire scene graph. The following choices separate these two time scales without losing the connection between them.\par}
 
-{\small The first choice concerns the source of the spatial representation. The baseline maintained a frame-based graph without a common map frame or loop closure. Extending it would have meant re-implementing incremental mapping, a mesh-grounded object layer, places, rooms, and loop-closure correction, all of which Hydra~\cite{hughes2022hydra} already provides in a real-time architecture evaluated on robotic data. Other systems were less suitable: SceneGraphFusion~\cite{wu2021scenegraphfusion} is restricted to a closed set of classes, and ConceptGraphs~\cite{gu2024conceptgraphs} applies foundation models to every observation, which is precisely the coupling that limits the update rate. Hydra was therefore adopted and deliberately kept close to its original form, with its mapping and optimisation algorithms unchanged. This focuses the contribution of this thesis on what Hydra does not offer, namely open-vocabulary semantics, mobility, and uncertainty, and keeps the framework compatible with future versions of Hydra.\par}
+{\small The first choice concerns the source of the spatial representation. The baseline maintained a frame-based graph without a common map frame or loop closure. Extending it would have meant re-implementing incremental mapping, a mesh-grounded object layer, places, rooms, and loop-closure correction, all of which Hydra already provides in a real-time architecture evaluated on robotic data. Other systems were less suitable: SceneGraphFusion~\cite{wu2021scenegraphfusion} is restricted to a closed set of classes, and ConceptGraphs~\cite{gu2024conceptgraphs} applies foundation models to every observation, which is precisely the coupling that limits the update rate. Hydra was therefore adopted and deliberately kept close to its original form, with its mapping and optimisation algorithms unchanged. This focuses the contribution of this thesis on what Hydra does not offer, namely open-vocabulary semantics, mobility, and uncertainty, and keeps the framework compatible with future versions of Hydra.\par}
 
 {\small Adopting Hydra brings one of its assumptions with it: object nodes are formed by clustering mesh vertices that share a label, so every pixel must be labelled before integration. Supplying class labels would have required either a closed set of classes, which contradicts open-vocabulary identification, or holding back Hydra's input until the VLM has answered, which reintroduces the coupling. Slot IDs resolve this conflict, because they are available immediately after tracking. Hydra can thus cluster objects as designed and at its native rate without ever seeing a semantic label, while the meaning of each slot is supplied later and independently.\par}
 
@@ -118,7 +118,7 @@ On the asynchronous path, the coordinator assigns a semantic label to each track
 
 {\small Each frame is anchored to an RGB image, whose timestamp $t$ serves as the reference time for all subsequent steps. The first step checks whether a depth image with approximately the same timestamp is available. If no such depth image exists, the frame is rejected, since the colour image cannot be related to the 3D structure of the scene. The second step checks geometric consistency between the two images, which must have identical resolution, so that each colour pixel corresponds to the same depth pixel and a segmentation mask computed on the RGB image can be lifted directly to 3D. A frame that violates this condition is likewise rejected. The depth image is then expressed in metric units, which are used throughout the framework; sources that provide depth in other units are converted at this stage. Depth values are, however, not filtered here, since range filtering is performed in Phase~1 (Section~\ref{sec:method_tracking}), where depth is first used.\par}
 
-{\small The third step checks whether the pose of the robot at time $t$ can be determined from the odometry. Since odometry is generally not sampled at the same instants as the camera, the base pose $\mathbf{T}_{\mathrm{WB}}(t)$ is interpolated to the RGB timestamp, which reduces the geometric error that would otherwise arise when an image captured during motion is projected with a pose from a slightly different time. If no sufficiently close odometry is available, the frame is rejected. This reflects a deliberate design choice: Hydra~\cite{hughes2022hydra} integrates every received frame into a persistent map, so discarding an inconsistent frame is preferable to integrating geometrically inconsistent data. Since the odometry describes the pose of the robot base rather than that of the camera, the camera pose is obtained by composing the interpolated base pose with the fixed transform from the robot base to the camera:
+{\small The third step checks whether the pose of the robot at time $t$ can be determined from the odometry. Since odometry is generally not sampled at the same instants as the camera, the base pose $\mathbf{T}_{\mathrm{WB}}(t)$ is interpolated to the RGB timestamp, which reduces the geometric error that would otherwise arise when an image captured during motion is projected with a pose from a slightly different time. If no sufficiently close odometry is available, the frame is rejected. This reflects a deliberate design choice: Hydra integrates every received frame into a persistent map, so discarding an inconsistent frame is preferable to integrating geometrically inconsistent data. Since the odometry describes the pose of the robot base rather than that of the camera, the camera pose is obtained by composing the interpolated base pose with the fixed transform from the robot base to the camera:
 \setlength{\abovedisplayskip}{12pt}\setlength{\belowdisplayskip}{12pt}%
 \setlength{\abovedisplayshortskip}{12pt}\setlength{\belowdisplayshortskip}{12pt}%
 \begin{equation}
@@ -161,7 +161,7 @@ Class-agnostic segmentation of the frames prepared in Section~\ref{sec:method_pr
 \subsection{Object Proposals and 3D Observations}
 \label{subsec:method_proposals}
 {\small
-Object proposals are generated by a promptable model of the Segment Anything family~\cite{kirillov2023segmentanything}, prompted with a regular grid of foreground points. A common interface returns a set of class-agnostic masks, so the remainder of the method is independent of the model behind it. Two interchangeable models are supported: the original SAM with a ViT-B encoder and NanoSAM~\cite{nanosam2023} (Section~\ref{sec:nanosam}), which has a considerably lower latency on embedded hardware but reduced accuracy, particularly for small objects. SAM uses its own automatic mask generation, whereas for NanoSAM the equivalent post-processing is realised as a wrapper (Section~\ref{subsec:nanosam_limitations}). In both cases, duplicate masks from neighbouring prompts are removed by NMS, and implausibly small masks are discarded, as they rarely represent complete objects and provide too few depth measurements. To bound the cost of all subsequent stages, the number of proposals per frame is limited, retaining the masks with the highest predicted quality. Since the choice of model trades proposal quality against update rate, it is determined experimentally in Section~\ref{sec:results_segmentation}. The result is a set of masks $\mathcal{M}_t = \{m_1, \dots, m_N\}$ for frame $t$.
+Object proposals are generated by a promptable model of the Segment Anything family~\cite{kirillov2023segmentanything}, prompted with a regular grid of foreground points. A common interface returns a set of class-agnostic masks, so the remainder of the method is independent of the model behind it. Two interchangeable models are supported: the original SAM with a ViT-B encoder and NanoSAM~\cite{nanosam2023} (Section~\ref{sec:nanosam}), which has a considerably lower latency on embedded hardware but reduced accuracy, particularly for small objects. SAM uses its own automatic mask generation, whereas for NanoSAM the equivalent post-processing is realised as a wrapper (Section~\ref{subsec:nanosam_limitations}). In both cases, duplicate masks from neighbouring prompts are removed by NMS~\cite{neubeck2006nms}, and implausibly small masks are discarded, as they rarely represent complete objects and provide too few depth measurements. To bound the cost of all subsequent stages, the number of proposals per frame is limited, retaining the masks with the highest predicted quality. Since the choice of model trades proposal quality against update rate, it is determined experimentally in Section~\ref{sec:results_segmentation}. The result is a set of masks $\mathcal{M}_t = \{m_1, \dots, m_N\}$ for frame $t$.
 
 Each mask is converted into a 3D observation. Depth is taken only from the largest connected region of the mask, because masks often contain detached fragments and boundary regions whose depth belongs to the background. A pixel $(u, v)$ with valid depth $d$ is back-projected with the pinhole model and transformed into the map frame using the camera pose of Equation~\ref{eq:camera_pose}:
 \begin{equation}
@@ -262,13 +262,13 @@ where $\mathcal{E}(o_i)$ is the set of tracks for which $o_i$ satisfies Equation
 {\small
 Each track holds a persistent identity, a smoothed centroid and volume, an accumulated 3D extent, and the image-space bounding box of its last observation. Centroid and volume are updated as exponential moving averages, for instance $\mathbf{c}_{\tau} \leftarrow \alpha\,\mathbf{c}_{\tau} + (1 - \alpha)\,\mathbf{c}_{o}$ with $\alpha \in (0, 1)$, which damps per-frame noise. The accumulated extent is the smallest axis-aligned box enclosing all associated observation boxes. It grows monotonically and thus approaches the full object over several partial views, but it never shrinks, so an erroneous association enlarges it permanently and facilitates further ones. The track centroid is deliberately not taken as the centre of this extent. Since an observation usually covers only part of an object, its centroid is the centre of the visible part, whereas the centre of the extent is the centre of everything observed so far. For a large object observed while the robot moves along it, the distance between the two grows with the distance travelled, so that a correct observation would fail the centroid test. Consecutive observations, in contrast, show largely the same part of the object, and the moving average follows them with a lag of approximately $\Delta c / (1 - \alpha)$, where $\Delta c$ denotes the displacement of the observed centroid between frames, independently of the size of the object. In addition, an outlier observation affects the moving average only temporarily, whereas it would enlarge the extent, and thus shift its centre, permanently. This compact state requires constant memory per track.
 
-Extended structures such as floors, walls and ceilings cannot be represented by a single box, since its extent would cover a large part of the map and its centroid would lie far from most of the structure. Each track is therefore divided into local segments of bounded horizontal span. Every segment receives its own slot ID (Section~\ref{sec:method_overview}) and thus its own object node in Hydra~\cite{hughes2022hydra}, while the track retains one identity and therefore one label for all its segments. An observation extends an open segment as long as the span limit is respected. A segment that reaches the limit is closed; subsequent observations either re-attach to it without enlarging its geometry or open a new segment. A single mask that already exceeds the limit is not split.
+Extended structures such as floors, walls and ceilings cannot be represented by a single box, since its extent would cover a large part of the map and its centroid would lie far from most of the structure. Each track is therefore divided into local segments of bounded horizontal span. Every segment receives its own slot ID (Section~\ref{sec:method_overview}) and thus its own object node in Hydra, while the track retains one identity and therefore one label for all its segments. An observation extends an open segment as long as the span limit is respected. A segment that reaches the limit is closed; subsequent observations either re-attach to it without enlarging its geometry or open a new segment. A single mask that already exceeds the limit is not split.
 \par}
 
 \subsection{Transfer of Object Observations to Hydra}
 \label{subsec:method_hydra_input}
 {\small
-The tracking results of every frame are passed to Hydra~\cite{hughes2022hydra} independently of the semantic labelling, so that the spatial representation is built up without delay. The masks are rendered into a semantic image and an instance image (Section~\ref{subsec:method_architecture}), in which each pixel carries the slot ID of the assigned local segment, so that Hydra forms one object node per segment. Each mask is rendered in the filtered form from which its geometry was computed, and overlapping masks are drawn in order of decreasing area, so that every pixel carries a single slot ID and small objects remain visible in front of large structures. Pixels without a track or with depth outside the valid range receive a reserved background ID and invalid depth, and for real sensor data the slot ID of a new track can be withheld until it has been observed in several frames. All data are transmitted with the timestamp of the original observation, so that Hydra integrates geometry and object identity from the same instant.
+The tracking results of every frame are passed to Hydra independently of the semantic labelling, so that the spatial representation is built up without delay. The masks are rendered into a semantic image and an instance image (Section~\ref{subsec:method_architecture}), in which each pixel carries the slot ID of the assigned local segment, so that Hydra forms one object node per segment. Each mask is rendered in the filtered form from which its geometry was computed, and overlapping masks are drawn in order of decreasing area, so that every pixel carries a single slot ID and small objects remain visible in front of large structures. Pixels without a track or with depth outside the valid range receive a reserved background ID and invalid depth, and for real sensor data the slot ID of a new track can be withheld until it has been observed in several frames. All data are transmitted with the timestamp of the original observation, so that Hydra integrates geometry and object identity from the same instant.
 \par}
 
 
@@ -308,12 +308,12 @@ Section~\ref{sec:method_overview} introduced the asynchronous, retrieval-first o
 
 {\small
 
-Since a track is labelled from a single image, the quality of that image largely determines the quality of the label. Each observation of a track is therefore assessed with three no-reference quality cues. The prominence $P$ measures the number of object pixels and is normalised logarithmically, reflecting the diminishing gain in visual information as an object grows larger in the image. The sharpness $S_{\mathrm{sharp}}$ is estimated from the variance of the Laplacian response~\cite{pechpacheco2000laplacian}, a widely used focus measure. The framing $M$ expresses how little of the object mask touches the border of the crop, and thus penalises objects that are cut off by the image boundary. With all cues normalised to $[0,1]$, the score of a candidate and the condition under which it replaces the stored crop are
+Since a track is labelled from a single image, the quality of that image largely determines the quality of the label. Each observation of a track is therefore assessed with three no-reference quality cues. The prominence $P$ measures the number of object pixels and is normalised logarithmically, reflecting the diminishing gain in visual information as an object grows larger in the image. The sharpness $S_{\mathrm{sharp}}$ is estimated from the variance of the Laplacian response~\cite{pechpacheco2000laplacian}, a widely used focus measure. The framing $M$ expresses how little of the object mask touches the border of the crop, and thus penalises objects that are cut off by the image boundary. With all cues normalised to $[0,1]$, the three cues are combined into a single quality score $S$ for each crop, and a new crop replaces the stored crop of the track only if its score is sufficiently higher:
 \begin{equation}
 S = w_P\,P + w_S\,S_{\mathrm{sharp}} + w_M\,M, \quad w_P + w_S + w_M = 1, \qquad S_{\mathrm{new}} > (1+h)\,S_{\mathrm{old}},
 \label{eq:crop_score}
 \end{equation}
-where $w_P$, $w_S$ and $w_M$ weight the cues and $h$ is a relative improvement margin.
+where $S \in [0,1]$ is the quality score of a crop, $w_P$, $w_S$ and $w_M$ weight the three cues, $S_{\mathrm{new}}$ and $S_{\mathrm{old}}$ are the scores of the new candidate and of the currently stored crop, and $h$ is a relative improvement margin. The weights were determined experimentally by comparing several weight ratios on recorded crop replacements, which led to $w_P = w_S = 0.4$ and $w_M = 0.2$ (Section~\ref{sec:results_tracking}).
 
 The cues are combined additively rather than multiplicatively. In a product, a single weak cue suppresses the entire score, so that dissimilar candidates collapse to similarly low values; a sum preserves the contribution of the remaining cues and keeps candidates distinguishable. The margin $h$ introduces hysteresis into the selection. Because view selection continues for as long as a track waits to be processed, consecutive frames supply many near-identical views whose scores differ only by noise; requiring a clear improvement prevents their continual exchange while still admitting genuinely better views as the robot approaches an object.
 
@@ -328,37 +328,93 @@ Within this enlarged crop, the target is marked by a boundary~\cite{shtedritski2
 
 {\small
 
-The structured result of the VLM comprises five fields: an open-vocabulary label, a label confidence, a mobility class, a mobility confidence, and a short description of the visual state of the object. The mobility class distinguishes three cases. An object is classified as dynamic only if it can change its position by its own means, which applies to humans, animals and self-propelled machines such as mobile robots. All other objects are classified as static, including the structural elements of a room, fixtures and furniture. The distinction thus refers to the capacity for self-propelled motion rather than to whether an object can be moved at all: an object that is occasionally relocated by a person remains static, since it does not change its position unless acted upon. The unknown class is used when the object itself could not be identified, so that no statement about its mobility can be made. An explicit no-result answer is provided for crops in which nothing can be identified, so that the model is not forced to name an object it cannot recognise.
-
-The label states what an object is, whereas its risk relevance frequently depends on its current state. The visual-state description therefore records what is visibly particular about the instance at the time of observation, namely items placed on or with it, its condition, or whether it appears active or in use, such as water on a floor or a display that is switched on. It excludes identity, material and colour, which are covered by the label, and has an explicit value for the case that nothing notable is visible. Together with the mobility class, this description constitutes the risk-relevant object information that the scene graph provides to downstream risk assessment; the framework records these observations rather than computing a risk score itself. As open-ended text, it is not used to accept or reject a result. When a label is obtained by retrieval, however, the stored description belongs to the reference observation rather than to the current instance, so the description is most informative for objects labelled directly by the VLM.
-
-Validation treats the fields asymmetrically. A result is rejected only on the basis of its label and label confidence, whereas a weak mobility decision is reduced to the unknown class without discarding an otherwise valid label, and a mobility class that contradicts an unambiguous label, for instance a person reported as static, is corrected for consistency. The instruction given to the model is organised as a structured decision procedure with priorities for ambiguous regions, such as surfaces carrying fixtures or transparent partitions, together with explicit guidance on calibrating the reported confidence~\cite{xiong2024uncertainty}. Its examples~\cite{brown2020fewshot} illustrate this procedure rather than enumerate permissible labels. The prompt variants considered during development are compared in Section~\ref{sec:results_vlm}.
+The VLM is the only component of the framework that interprets what an object is, and its answer is the source of all semantic and risk-relevant information that later appears in the scene graph. For this reason, the model is not asked for free text but for a structured result with a fixed set of fields, which can be checked automatically, stored in the visual memory, and attached to the corresponding object node. Each request contains a single crop in which the target object is marked, and the model returns exactly one JSON object with five fields: an open-vocabulary label, a label confidence, a mobility class, a mobility confidence, and a short description of the visual state of the object. Figure~\ref{fig:method_vlm_output} illustrates this output for an example crop and shows how the fields are validated and passed on to the scene graph. The label is a concise, singular, lowercase name that describes what the object actually is, without a predefined list of permissible classes, so that the vocabulary of the scene graph is not restricted in advance. Properties such as colour, condition, or activity are deliberately excluded from the label and are reported in the visual-state description instead, so that the same object receives the same label regardless of its current state. The label confidence is a value between 0 and 1 that the model reports together with the label. Because language models tend to report uniformly high confidence, the instruction asks explicitly for a lower value on difficult crops, stating that a low confidence on a hard crop is preferable to a confident wrong answer. For crops in which nothing can be identified, an explicit no-result answer is provided, consisting of a reserved label and a confidence of zero, so that the model is not forced to name an object it cannot recognise.
 
 }
 
+\begin{figure}[htbp]
+\centering
+\providecolor{rsgblue}{RGB}{0,114,178}
+\providecolor{rsgorange}{RGB}{230,159,0}
+\providecolor{rsggreen}{RGB}{0,158,115}
+\begin{tikzpicture}[
+    font=\footnotesize,
+    >=Latex,
+    panel/.style={draw=#1!75!black, fill=#1!6, rounded corners=3pt, line width=0.6pt, inner sep=5pt, align=left, anchor=north west, execute at begin node={\hyphenpenalty=10000\exhyphenpenalty=10000}},
+    arr/.style={->, line width=0.7pt, draw=black!65},
+    lab/.style={font=\scriptsize, text=black!70}
+]
+% ---------------- row 1: input, model, structured output ----------------
+\node[panel=rsgblue, text width=8.3cm] (json) at (5.6,0) {%
+\textbf{\textcolor{rsgblue!75!black}{Structured output}}\\[3pt]
+\scriptsize
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{4.6cm}@{\hspace{3mm}}>{\raggedright\arraybackslash}p{3.3cm}@{}}
+\texttt{"label": "table"}               & object name \\
+\texttt{"label\_confidence": 0.90}       & label confidence \\
+\texttt{"mobility\_class": "static"}     & mobility class \\
+\texttt{"mobility\_confidence": 0.99}    & mobility confidence \\
+\texttt{"object\_detail": "monitor and keyboard on table"} & visual state \\
+\end{tabular}};
+\coordinate (rowtop) at (json.north);
+\coordinate (rowbot) at (json.south);
 
+\path let \p1=(json.north), \p2=(json.south) in node[panel=black, minimum width=2.2cm, minimum height=\y1-\y2] (crop) at (0,0) {};
+\node[font=\footnotesize\bfseries, anchor=north] at ($(crop.north)+(0,-3pt)$) {Input};
+\begin{scope}[shift={($(crop.center)+(0,-0.22)$)}]
+  \fill[white] (-0.88,-0.78) rectangle (0.88,0.64);
+  \draw[black!40, line width=0.5pt] (-0.68,-0.40) rectangle (0.68,0.02);
+  \draw[black!40, line width=0.5pt] (-0.58,-0.40) -- (-0.58,-0.72) (0.58,-0.40) -- (0.58,-0.72);
+  \draw[black!40, line width=0.5pt] (-0.28,0.02) rectangle (0.24,0.44);
+  \draw[rsgorange, line width=1.1pt, rounded corners=1pt] (-0.80,-0.76) rectangle (0.80,0.56);
+\end{scope}
 
+\path let \p1=(json.north), \p2=(json.south) in node[panel=black, minimum width=1.9cm, minimum height=\y1-\y2] (vlm) at (2.95,0) {};
+\node[align=center] at (vlm.center) {\textbf{VLM}};
+\draw[arr] (crop.east |- vlm.center) -- (vlm.west);
+\draw[arr] (vlm.east) -- (json.west |- vlm.east);
 
+% ---------------- row 2: validation and object node ----------------
+\node[panel=rsgorange, text width=8.0cm] (val) at ($(crop.south west)+(0,-1.1cm)$) {%
+\textbf{\textcolor{rsgorange!75!black}{Validation}}\\[3pt]
+\scriptsize
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{5.0cm}@{\hspace{1mm}}c@{\hspace{1mm}}>{\raggedright\arraybackslash}p{2.5cm}@{}}
+answer is not valid JSON                     & $\rightarrow$ & result rejected \\
+label invalid or confidence ${<}\,0.80$ & $\rightarrow$ & result rejected \\
+mobility invalid or confidence ${<}\,0.70$ & $\rightarrow$ & mobility unknown \\
+\end{tabular}};
 
+\node[panel=rsggreen, text width=4.3cm, anchor=north east, font=\scriptsize] (node) at (json.east |- val.north) {%
+{\footnotesize\textbf{\textcolor{rsggreen!70!black}{Object node}}}\\[3pt]
+label and label confidence\\
+mobility class and confidence\\
+visual-state description};
 
+% flow arrows
+\draw[arr] (json.south -| 7.2,0) -- (val.north -| 7.2,0);
+\draw[arr] (val.east |- node.center) -- node[lab, above] {accepted} (node.west |- node.center);
+\draw[arr, dashed] (val.north -| crop.center) -- node[lab, right, align=left] {rejected: relabelled from a later\\crop, at most 3 attempts} (crop.south);
+\end{tikzpicture}
+\caption[Structured output of the VLM]{Structured output of the VLM for an example crop and its validation.}
+\label{fig:method_vlm_output}
+\end{figure}
 
+{\small
 
+The mobility class describes whether an object can change its position by its own means and distinguishes three cases. An object is classified as dynamic only if it is capable of self-propelled motion, which applies to humans, animals and self-propelled machines such as mobile robots. All other objects are classified as static, including the structural elements of a room, fixtures and furniture. The distinction thus refers to the capacity for self-propelled motion rather than to whether an object can be moved at all: a chair that is occasionally relocated by a person remains static, since it does not change its position unless acted upon. The unknown class is used when the object itself could not be identified, so that no statement about its mobility can be made. The mobility confidence is reported separately from the label confidence, since an object can be identified reliably while its mobility remains ambiguous, or vice versa. The mobility class is directly relevant to risk assessment, because static and dynamic objects pose different kinds of hazards and are therefore treated differently in the scene graph (Section~\ref{sec:method_uncertainty}): the position of a static object remains valid over time, whereas a dynamic object is represented by its most recent observation.
 
+}
 
+{\small
 
+The label states what an object is, whereas its risk relevance frequently depends on its current state. A floor is harmless when dry but becomes a slipping hazard when water is spilled on it, and a table becomes relevant for collision assessment when objects protrude beyond its edge. The visual-state description therefore records, in a short phrase of at most ten words, what is visibly particular about the instance at the time of observation: items placed on or with it, its condition, or whether it appears active or in use, such as a display that is switched on. It excludes identity, material and colour, which are covered by the label, and has an explicit value for the case that nothing notable is visible, so that an empty description is distinguishable from a missing one. Together with the mobility class, this description constitutes the risk-relevant object information that the scene graph provides to downstream risk assessment. The framework thus records observations that a risk assessment can build on, rather than computing a risk score itself, which keeps the scene graph independent of any particular risk model. As open-ended text, the description is not used to accept or reject a result. When a label is obtained by retrieval, however, the stored description belongs to the reference observation rather than to the current instance, so the description is most informative for objects labelled directly by the VLM.
 
+}
 
+{\small
 
+Before a result is accepted, it is validated by the Phase~1 coordinator using a set of fixed rules, so that the VLM never checks its own answer, and the fields are treated asymmetrically according to their importance. The answer must first be parseable as a JSON object; otherwise, it is rejected. Beyond this, a result is rejected only on the basis of its label: if the label is missing or unknown, if the model has returned the no-result answer, or if the label confidence is missing or below a threshold of 0.80, the result is discarded and the track is labelled again from a later and preferably better crop, up to a maximum of three attempts, after which it remains an unclassified object. A weak mobility decision, by contrast, does not invalidate an otherwise reliable label. If the mobility class is not one of the three permitted classes, or if the mobility confidence is below 0.70, the mobility class is set to unknown while the label is kept. Accepted results are written into the visual memory and attached to the object node, together with both confidence values, so that the uncertainty of each decision remains available in the scene graph. Several variants of the instruction given to the model were compared during development (Section~\ref{sec:results_vlm}), and the final instruction is given in Appendix~\ref{app:vlm_prompts}.
 
-
-
-
-
-
-
-
-
-
+}
 
 
 \section{Scene Graph Fusion and Uncertainty Modelling}
@@ -366,7 +422,7 @@ Validation treats the fields asymmetrically. A result is rejected only on the ba
 
 {\small
 
-The semantic interpretation of objects (Sections~\ref{sec:method_tracking} and~\ref{sec:method_labelling}) and the spatial scene graph maintained by Hydra~\cite{hughes2022hydra} are produced independently and at different rates. This section describes how both are combined into a single risk-annotated scene graph (Section~\ref{subsec:method_graph_fusion}) and how the uncertainty associated with each object is represented within it (Section~\ref{sec:method_uncertainty}).
+The semantic interpretation of objects (Sections~\ref{sec:method_tracking} and~\ref{sec:method_labelling}) and the spatial scene graph maintained by Hydra are produced independently and at different rates. This section describes how both are combined into a single risk-annotated scene graph (Section~\ref{subsec:method_graph_fusion}) and how the uncertainty associated with each object is represented within it (Section~\ref{sec:method_uncertainty}).
 
 }
 
@@ -504,7 +560,7 @@ When no longer observed & Retained with decreasing presence confidence & Withdra
 \end{tabular}
 \end{table}
 
-The first aspect is the spatial representation. Hydra~\cite{hughes2022hydra} creates object nodes from surfaces that are reconstructed consistently over time. This works well for static objects, whose surfaces accumulate at the same location with every observation. A moving object, by contrast, does not remain in place long enough for its surface to accumulate, so that Hydra may never create a node for it, even though it has been reliably identified by the perception pipeline. Such dynamic objects are therefore added to the fused graph by the fusion stage itself, using only their most recent observation. The extent observed over the whole track is deliberately not used, since for a moving object it would cover the entire path travelled rather than the space the object currently occupies. Without this step, the objects that are most relevant for risk assessment would be missing from the scene graph precisely because they move.
+The first aspect is the spatial representation. Hydra creates object nodes from surfaces that are reconstructed consistently over time. This works well for static objects, whose surfaces accumulate at the same location with every observation. A moving object, by contrast, does not remain in place long enough for its surface to accumulate, so that Hydra may never create a node for it, even though it has been reliably identified by the perception pipeline. Such dynamic objects are therefore added to the fused graph by the fusion stage itself, using only their most recent observation. The extent observed over the whole track is deliberately not used, since for a moving object it would cover the entire path travelled rather than the space the object currently occupies. Without this step, the objects that are most relevant for risk assessment would be missing from the scene graph precisely because they move.
 
 The second aspect is the decay of the presence confidence (Equation~\ref{eq:presence_decay}). Because a dynamic object is expected to change its position, its presence confidence decays within a short time after it was last observed. The presence confidence of a static object decays slowly, so that furniture and structures remain credible long after leaving the field of view. Objects of unknown mobility are treated as static, since in the absence of evidence that an object moves, assuming that it has stayed in place is the safer choice.
 
